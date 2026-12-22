@@ -33,8 +33,8 @@
       border-radius: 999px;
       background: var(--secondary-container);
       color: var(--on-secondary-container);
-      font: 700 24px/1 "Google Sans Flex", sans-serif;
-      letter-spacing: 0.06em;
+      font: 700 28px/1 "Google Sans Flex", sans-serif;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
     }
     .hub-h1 {
@@ -52,7 +52,7 @@
     .hub-tabs {
       position: absolute;
       left: 108px;
-      top: 600px;
+      top: 540px;
       width: 864px;
       height: 84px;
       border-radius: 999px;
@@ -66,7 +66,7 @@
       position: relative;
       z-index: 1;
       text-align: center;
-      font: 650 27px/1 "Google Sans Flex", sans-serif;
+      font: 650 28px/1 "Google Sans Flex", sans-serif;
       color: var(--on-surface-variant);
     }
     .hub-tab.on {
@@ -87,17 +87,17 @@
     .hub-cards {
       position: absolute;
       left: 108px;
-      top: 724px;
+      top: 656px;
       width: 864px;
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      gap: 20px;
     }
     .hub-card {
       display: flex;
       gap: 26px;
       align-items: center;
-      padding: 32px 30px;
+      padding: 26px 28px;
       border-radius: 28px;
       background: var(--surface-container);
       box-shadow: inset 0 0 0 3px transparent;
@@ -108,8 +108,8 @@
     }
     .hub-badge {
       flex: none;
-      width: 140px;
-      height: 140px;
+      width: 120px;
+      height: 120px;
       overflow: visible;
     }
     .hub-badge path {
@@ -131,13 +131,19 @@
     }
     .hub-meta p {
       display: flex;
-      gap: 14px;
+      flex-wrap: wrap;
+      row-gap: 8px;
+      column-gap: 12px;
       align-items: center;
-      font: 550 22px/1 "Google Sans Flex", sans-serif;
+      font: 550 28px/1 "Google Sans Flex", sans-serif;
       color: var(--on-surface-variant);
     }
     .hub-card.on .hub-meta p {
       color: var(--on-primary-container);
+    }
+    .hub-sub,
+    .hub-dur {
+      white-space: nowrap;
     }
     .hub-sub {
       font-weight: 750;
@@ -153,12 +159,12 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      height: 44px;
+      height: 48px;
       padding: 0 16px 0 7px;
       border-radius: 999px;
       background: var(--surface-container-highest);
       color: var(--on-surface);
-      font: 650 21px/1 "Google Sans Flex", sans-serif;
+      font: 650 28px/1 "Google Sans Flex", sans-serif;
     }
     .hub-sw b {
       width: 30px;
@@ -177,7 +183,7 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
-      font: 650 24px/1 "Google Sans Flex", sans-serif;
+      font: 650 28px/1 "Google Sans Flex", sans-serif;
       color: var(--on-surface-variant);
     }
     .hub-foot svg {
@@ -279,7 +285,7 @@
       M3Motion.initShapes(scope);
       const tl = gsap.timeline({ paused: true });
       const E = M3Motion.EASE;
-      tl.fromTo("#hub-top", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: E.emphasized }, 0);
+      tl.fromTo("#hub-top", { y: 24 }, { y: 0, duration: 0.5, ease: E.emphasized }, 0);
       tl.fromTo("#hub-tabs", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: E.spatial }, 0.15);
       [1, 2, 3, 4].forEach((i) => {
         tl.fromTo("#hub-card-" + i, { y: 80, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: E.spatial }, 0.25 + i * 0.08);
