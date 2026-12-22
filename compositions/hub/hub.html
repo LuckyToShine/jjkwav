@@ -4,14 +4,318 @@
       position: absolute;
       inset: 0;
     }
+    /* M3 Expressive hub. Colours come from the kit's .m3-dark / .m3-light roles (seed #6750A4). */
+    .hub-ui {
+      position: absolute;
+      inset: 0;
+      background: var(--surface-dim, var(--background));
+      color: var(--on-surface);
+      font-family: "Google Sans Flex", sans-serif;
+    }
+    .hub-ui.m3-light {
+      background: var(--background);
+    }
+    .hub-top {
+      position: absolute;
+      left: 108px;
+      right: 108px;
+      top: 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .hub-kicker {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      height: 48px;
+      padding: 0 22px;
+      border-radius: 999px;
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      font: 700 24px/1 "Google Sans Flex", sans-serif;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .hub-h1 {
+      font: 900 150px/1.04 "Google Sans Flex", sans-serif;
+      font-stretch: 125%;
+      font-variation-settings: "ROND" 100;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+    }
+    .hub-lede {
+      font: 500 32px/1.3 "Google Sans Flex", sans-serif;
+      color: var(--on-surface-variant);
+      max-width: 820px;
+    }
+    .hub-tabs {
+      position: absolute;
+      left: 108px;
+      top: 600px;
+      width: 864px;
+      height: 84px;
+      border-radius: 999px;
+      background: var(--surface-container-high);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: center;
+      overflow: hidden;
+    }
+    .hub-tab {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      font: 650 27px/1 "Google Sans Flex", sans-serif;
+      color: var(--on-surface-variant);
+    }
+    .hub-tab.on {
+      color: var(--on-primary);
+    }
+    .hub-tab b {
+      font-weight: 850;
+    }
+    .hub-ind {
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      width: 204px;
+      height: 72px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+    .hub-cards {
+      position: absolute;
+      left: 108px;
+      top: 724px;
+      width: 864px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .hub-card {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+      padding: 32px 30px;
+      border-radius: 28px;
+      background: var(--surface-container);
+      box-shadow: inset 0 0 0 3px transparent;
+    }
+    .hub-card.on {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .hub-badge {
+      flex: none;
+      width: 140px;
+      height: 140px;
+      overflow: visible;
+    }
+    .hub-badge path {
+      fill: var(--tertiary-container);
+    }
+    .hub-badge text {
+      font: 850 34px "Google Sans Flex", sans-serif;
+      fill: var(--on-tertiary-container);
+    }
+    .hub-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+    .hub-meta h2 {
+      font: 750 31px/1.12 "Google Sans Flex", sans-serif;
+      color: inherit;
+    }
+    .hub-meta p {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      font: 550 22px/1 "Google Sans Flex", sans-serif;
+      color: var(--on-surface-variant);
+    }
+    .hub-card.on .hub-meta p {
+      color: var(--on-primary-container);
+    }
+    .hub-sub {
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .hub-swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hub-sw {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 44px;
+      padding: 0 16px 0 7px;
+      border-radius: 999px;
+      background: var(--surface-container-highest);
+      color: var(--on-surface);
+      font: 650 21px/1 "Google Sans Flex", sans-serif;
+    }
+    .hub-sw b {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+    }
+    .hub-sw b + b {
+      margin-left: -12px;
+      margin-right: 6px;
+    }
+    .hub-foot {
+      position: absolute;
+      left: 108px;
+      top: 1716px;
+      width: 560px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font: 650 24px/1 "Google Sans Flex", sans-serif;
+      color: var(--on-surface-variant);
+    }
+    .hub-foot svg {
+      width: 560px;
+      height: 40px;
+      overflow: visible;
+    }
+    .hub-fab {
+      position: absolute;
+      left: 712px;
+      top: 1680px;
+      width: 260px;
+      height: 112px;
+      border-radius: 32px;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font: 750 32px/1 "Google Sans Flex", sans-serif;
+      cursor: pointer;
+    }
+    .hub-fab svg {
+      width: 44px;
+      height: 44px;
+    }
+    .hub-ui .hub-claro,
+    .hub-ui.m3-light .hub-oscuro {
+      display: none;
+    }
+    .hub-ui.m3-light .hub-claro {
+      display: inline;
+    }
   </style>
   <div id="root" class="jjk-frame" data-composition-id="hub" data-width="1080" data-height="1920">
-    <div id="hub-title" class="clip jjk-title" data-start="0" data-duration="6" style="position: absolute; left: 108px; top: 860px; width: 864px; text-align: center">jjkwav</div>
+    <div id="hub-ui" class="hub-ui m3-dark">
+      <div id="hub-top" class="hub-top">
+        <span class="hub-kicker">HyperFrames · Material 3 Expressive</span>
+        <div class="hub-h1">jjkwav</div>
+        <div class="hub-lede">Four Jujutsu Kaisen ink skits, two colours per character, cut on the real audio. Voices by Glopsicle.</div>
+      </div>
+      <div id="hub-tabs" class="hub-tabs">
+        <span id="hub-ind" class="hub-ind"></span>
+        <span id="hub-tab-1" class="hub-tab"><b>01</b> Gojo</span><span id="hub-tab-2" class="hub-tab"><b>02</b> Dagon</span><span id="hub-tab-3" class="hub-tab"><b>03</b> Geto</span><span id="hub-tab-4" class="hub-tab"><b>04</b> Kusakabe</span>
+      </div>
+      <div id="hub-cards" class="hub-cards">
+      <article id="hub-card-1" class="hub-card">
+        <svg class="hub-badge" viewBox="0 0 100 100" aria-hidden="true"><path id="hub-badge-1" data-shape="sided-cookie9" /><text x="50" y="62" text-anchor="middle">01</text></svg>
+        <div class="hub-meta">
+          <h2>&ldquo;Beefing with a one-year-old&rdquo;</h2>
+          <p><span class="hub-sub">Gojo meets Megumi</span><span class="hub-dur">1:07 · 24 cuts · 34 lines</span></p>
+          <div class="hub-swatches"><span class="hub-sw"><b style="background:#F2D2A9"></b><b style="background:#5E3614"></b>Toji</span><span class="hub-sw"><b style="background:#A6DCFF"></b><b style="background:#143A73"></b>Gojo</span><span class="hub-sw"><b style="background:#AEF5E8"></b><b style="background:#0D4A47"></b>Megumi</span><span class="hub-sw"><b style="background:#D9CCFF"></b><b style="background:#3B2B6E"></b>Ijichi</span></div>
+        </div>
+      </article>
+      <article id="hub-card-2" class="hub-card">
+        <svg class="hub-badge" viewBox="0 0 100 100" aria-hidden="true"><path id="hub-badge-2" data-shape="flower" /><text x="50" y="62" text-anchor="middle">02</text></svg>
+        <div class="hub-meta">
+          <h2>&ldquo;The nonchalant friend.&rdquo;</h2>
+          <p><span class="hub-sub">Dagon's beach</span><span class="hub-dur">1:02 · 18 cuts · 33 lines</span></p>
+          <div class="hub-swatches"><span class="hub-sw"><b style="background:#B8F5B0"></b><b style="background:#175222"></b>Maki</span><span class="hub-sw"><b style="background:#FFD5A1"></b><b style="background:#6B3510"></b>Naobito</span></div>
+        </div>
+      </article>
+      <article id="hub-card-3" class="hub-card">
+        <svg class="hub-badge" viewBox="0 0 100 100" aria-hidden="true"><path id="hub-badge-3" data-shape="sunny" /><text x="50" y="62" text-anchor="middle">03</text></svg>
+        <div class="hub-meta">
+          <h2>&ldquo;That one friend that's just kind of evil.&rdquo;</h2>
+          <p><span class="hub-sub">Geto's third year</span><span class="hub-dur">1:17 · 24 cuts · 31 lines</span></p>
+          <div class="hub-swatches"><span class="hub-sw"><b style="background:#A6DCFF"></b><b style="background:#143A73"></b>Gojo</span><span class="hub-sw"><b style="background:#D4BAFF"></b><b style="background:#36186E"></b>Geto</span><span class="hub-sw"><b style="background:#FFC2D1"></b><b style="background:#6B1D36"></b>Shoko</span></div>
+        </div>
+      </article>
+      <article id="hub-card-4" class="hub-card">
+        <svg class="hub-badge" viewBox="0 0 100 100" aria-hidden="true"><path id="hub-badge-4" data-shape="soft-burst" /><text x="50" y="62" text-anchor="middle">04</text></svg>
+        <div class="hub-meta">
+          <h2>&ldquo;No, after you! (I insist)&rdquo;</h2>
+          <p><span class="hub-sub">Kusakabe at the stairs</span><span class="hub-dur">1:05 · 24 cuts · 32 lines</span></p>
+          <div class="hub-swatches"><span class="hub-sw"><b style="background:#F5DCA8"></b><b style="background:#5C3B12"></b>Kusakabe</span><span class="hub-sw"><b style="background:#D6F5E3"></b><b style="background:#18422C"></b>Panda</span><span class="hub-sw"><b style="background:#FFB085"></b><b style="background:#6E1F0E"></b>Jogo</span></div>
+        </div>
+      </article>
+      </div>
+      <div id="hub-foot" class="hub-foot">
+        <span id="hub-next">Up next: skit 01</span>
+        <svg viewBox="0 0 576 40" aria-hidden="true">
+          <defs><clipPath id="hub-prog-clip"><rect id="hub-prog-fill" x="0" y="0" width="576" height="40" /></clipPath></defs>
+          <path d="M0 20 Q12 10 24 20 Q36 30 48 20 Q60 10 72 20 Q84 30 96 20 Q108 10 120 20 Q132 30 144 20 Q156 10 168 20 Q180 30 192 20 Q204 10 216 20 Q228 30 240 20 Q252 10 264 20 Q276 30 288 20 Q300 10 312 20 Q324 30 336 20 Q348 10 360 20 Q372 30 384 20 Q396 10 408 20 Q420 30 432 20 Q444 10 456 20 Q468 30 480 20 Q492 10 504 20 Q516 30 528 20 Q540 10 552 20 Q564 30 576 20" fill="none" stroke="var(--m3-track)" stroke-width="6" stroke-linecap="round" />
+          <path d="M0 20 Q12 10 24 20 Q36 30 48 20 Q60 10 72 20 Q84 30 96 20 Q108 10 120 20 Q132 30 144 20 Q156 10 168 20 Q180 30 192 20 Q204 10 216 20 Q228 30 240 20 Q252 10 264 20 Q276 30 288 20 Q300 10 312 20 Q324 30 336 20 Q348 10 360 20 Q372 30 384 20 Q396 10 408 20 Q420 30 432 20 Q444 10 456 20 Q468 30 480 20 Q492 10 504 20 Q516 30 528 20 Q540 10 552 20 Q564 30 576 20" fill="none" stroke="var(--primary)" stroke-width="8" stroke-linecap="round" clip-path="url(#hub-prog-clip)" />
+        </svg>
+      </div>
+      <div id="hub-fab" class="hub-fab" role="button" aria-label="Claro / Oscuro">
+        <svg class="hub-oscuro" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.3 22a10 10 0 0 1-2.9-19.6 8 8 0 0 0 10.2 10.2A10 10 0 0 1 12.3 22z" /></svg>
+        <svg class="hub-claro" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor" /><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" /></svg>
+        <span class="hub-oscuro">Oscuro</span><span class="hub-claro">Claro</span>
+      </div>
+    </div>
   </div>
   <script>
     (function () {
+      const scope = document.querySelector('[data-composition-id="hub"]');
+      M3Motion.initShapes(scope);
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo("#hub-title", { y: 40 }, { y: 0, duration: 0.6, ease: "back.out(1.7)" }, 0);
+      const E = M3Motion.EASE;
+      tl.fromTo("#hub-top", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: E.emphasized }, 0);
+      tl.fromTo("#hub-tabs", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: E.spatial }, 0.15);
+      [1, 2, 3, 4].forEach((i) => {
+        tl.fromTo("#hub-card-" + i, { y: 80, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: E.spatial }, 0.25 + i * 0.08);
+      });
+      tl.fromTo("#hub-foot", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: E.effects }, 0.6);
+      tl.fromTo("#hub-fab", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: E.spatialFast }, 0.7);
+      tl.fromTo("#hub-prog-fill", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, transformOrigin: "0% 50%", duration: 6, ease: "none" }, 0);
+
+      // Pill-tab switcher: the indicator walks 01 > 02 > 03 > 04 > 01; the matching card lights up and its badge morphs.
+      const order = [1, 2, 3, 4, 1];
+      const shapes = ["sunny", "gem", "boom", "clamshell", "sided-cookie9"];
+      order.forEach((n, k) => {
+        const t = 0.9 + k * 0.85;
+        tl.to("#hub-ind", { x: (n - 1) * 213, duration: 0.45, ease: E.spatial }, t);
+        [1, 2, 3, 4].forEach((m) => {
+          tl.set("#hub-tab-" + m, { attr: { class: m === n ? "hub-tab on" : "hub-tab" } }, t + 0.12);
+          tl.set("#hub-card-" + m, { attr: { class: m === n ? "hub-card on" : "hub-card" } }, t + 0.12);
+        });
+        M3Motion.morph(tl, scope, "#hub-badge-" + n, shapes[k], t, { duration: 0.5, rotate: 45 });
+      });
+      tl.set("#hub-tab-1", { attr: { class: "hub-tab on" } }, 0);
+      tl.set("#hub-card-1", { attr: { class: "hub-card on" } }, 0);
+
+      // Claro / Oscuro FAB: press, flip the theme, press again, flip back before skit 01 (dark).
+      [[2.55, "hub-ui m3-light"], [4.55, "hub-ui m3-dark"]].forEach(([t, cls]) => {
+        tl.to("#hub-fab", { scaleX: 1.06, scaleY: 0.9, duration: 0.1, ease: E.exit }, t);
+        tl.to("#hub-fab", { scaleX: 1, scaleY: 1, duration: 0.35, ease: E.spatialFast }, t + 0.1);
+        tl.set("#hub-ui", { attr: { class: cls } }, t + 0.12);
+      });
+      tl.fromTo("#hub-next", { x: 0 }, { x: 12, duration: 0.3, ease: E.spatial }, 5.3);
+
+      // A real click also toggles the theme in the browser preview (no motion, nothing timed).
+      scope.querySelector("#hub-fab").addEventListener("click", function () {
+        const ui = scope.querySelector("#hub-ui");
+        ui.setAttribute("class", ui.classList.contains("m3-light") ? "hub-ui m3-dark" : "hub-ui m3-light");
+      });
       window.__timelines["hub"] = tl;
     })();
   </script>
