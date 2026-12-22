@@ -8,3 +8,4 @@ __pycache__/
 renders/
 .hyperframes/
 *.mp4
+.thumbnails/
