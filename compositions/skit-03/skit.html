@@ -1,0 +1,72 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    /* Cast palette (2 colours each: light fill + same-hue dark ink). See design.md. */
+  </style>
+  <div id="root" class="jjk-frame" data-composition-id="skit-03" data-width="1080" data-height="1920">
+    <!-- Audio: normalized copy of 3.wav (ffprobe 77.505306 s). Gitignored; ./scripts/import-rwav.sh makes it. -->
+    <audio id="s3-audio" class="clip" src="assets/audio/3-norm.wav" data-start="0" data-duration="77.505306" data-track-index="9" data-volume="1"></audio>
+
+    <header id="s3-head" class="jjk-head">
+      <div class="jjk-chips">
+        <span class="jjk-chip">Skit 03 / 04</span>
+        <span class="jjk-chip outline">Geto's third year</span>
+        <span class="jjk-chip outline">Audio: Glopsicle</span>
+      </div>
+      <div class="jjk-title">&ldquo;That one friend that's just kind of evil.&rdquo;</div>
+    </header>
+
+    <svg id="s3-rim" class="jjk-stage-rim" viewBox="0 0 1020 1270" aria-hidden="true">
+      <path transform="translate(10 10)" d="M0 26 C20.83 -2 20.83 -2 41.67 26 C62.50 54 62.50 54 83.33 26 C104.17 -2 104.17 -2 125.00 26 C145.83 54 145.83 54 166.67 26 C187.50 -2 187.50 -2 208.33 26 C229.17 54 229.17 54 250.00 26 C270.83 -2 270.83 -2 291.67 26 C312.50 54 312.50 54 333.33 26 C354.17 -2 354.17 -2 375.00 26 C395.83 54 395.83 54 416.67 26 C437.50 -2 437.50 -2 458.33 26 C479.17 54 479.17 54 500.00 26 C520.83 -2 520.83 -2 541.67 26 C562.50 54 562.50 54 583.33 26 C604.17 -2 604.17 -2 625.00 26 C645.83 54 645.83 54 666.67 26 C687.50 -2 687.50 -2 708.33 26 C729.17 54 729.17 54 750.00 26 C770.83 -2 770.83 -2 791.67 26 C812.50 54 812.50 54 833.33 26 C854.17 -2 854.17 -2 875.00 26 C895.83 54 895.83 54 916.67 26 C937.50 -2 937.50 -2 958.33 26 C979.17 54 979.17 54 1000.00 26 L1000 1206 Q1000 1250 956 1250 L44 1250 Q0 1250 0 1206 Z" fill="#211f26" stroke="#4f378b" stroke-width="10" />
+    </svg>
+
+    <div id="s3-stage" class="jjk-stage">
+      <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <defs>
+          <!-- 8 fps line boil: GegeBoil.run steps every .s3-turb seed through [1, 7, 19] -->
+          <filter id="s3-boil" x="-4%" y="-4%" width="108%" height="108%">
+            <feTurbulence class="s3-turb" type="fractalNoise" baseFrequency="0.021" numOctaves="2" seed="1" />
+            <feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+          <filter id="s3-boil-hot" x="-4%" y="-4%" width="108%" height="108%">
+            <feTurbulence class="s3-turb" type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="1" />
+            <feDisplacementMap in="SourceGraphic" scale="6" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+        </defs>
+      </svg>
+      <!-- SHOTS: one .jjk-shot.clip per camera angle, back to back (hard cuts). -->
+    </div>
+
+    <!-- CAPTIONS: one .jjk-cap.clip per spoken line, coloured by speaker. -->
+
+    <!-- Morphing M3 Expressive badge: changes shape on every cut. -->
+    <svg id="s3-badge" class="jjk-badge" viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; left: 944px; top: 168px; width: 104px; height: 104px; overflow: visible">
+      <path id="s3-badge-shape" data-shape="sunny" fill="#d0bcff" />
+      <text x="50" y="62" text-anchor="middle" font-family="Google Sans Flex, sans-serif" font-weight="800" font-size="34" fill="#381e72">03</text>
+    </svg>
+
+    <svg id="s3-prog" class="jjk-prog" viewBox="0 0 864 40" aria-hidden="true">
+      <defs>
+        <clipPath id="s3-prog-clip"><rect id="s3-prog-fill" x="0" y="0" width="864" height="40" /></clipPath>
+      </defs>
+      <path d="M0 20 Q12 10 24 20 Q36 30 48 20 Q60 10 72 20 Q84 30 96 20 Q108 10 120 20 Q132 30 144 20 Q156 10 168 20 Q180 30 192 20 Q204 10 216 20 Q228 30 240 20 Q252 10 264 20 Q276 30 288 20 Q300 10 312 20 Q324 30 336 20 Q348 10 360 20 Q372 30 384 20 Q396 10 408 20 Q420 30 432 20 Q444 10 456 20 Q468 30 480 20 Q492 10 504 20 Q516 30 528 20 Q540 10 552 20 Q564 30 576 20 Q588 10 600 20 Q612 30 624 20 Q636 10 648 20 Q660 30 672 20 Q684 10 696 20 Q708 30 720 20 Q732 10 744 20 Q756 30 768 20 Q780 10 792 20 Q804 30 816 20 Q828 10 840 20 Q852 30 864 20" fill="none" stroke="#4f378b" stroke-width="6" stroke-linecap="round" />
+      <path d="M0 20 Q12 10 24 20 Q36 30 48 20 Q60 10 72 20 Q84 30 96 20 Q108 10 120 20 Q132 30 144 20 Q156 10 168 20 Q180 30 192 20 Q204 10 216 20 Q228 30 240 20 Q252 10 264 20 Q276 30 288 20 Q300 10 312 20 Q324 30 336 20 Q348 10 360 20 Q372 30 384 20 Q396 10 408 20 Q420 30 432 20 Q444 10 456 20 Q468 30 480 20 Q492 10 504 20 Q516 30 528 20 Q540 10 552 20 Q564 30 576 20 Q588 10 600 20 Q612 30 624 20 Q636 10 648 20 Q660 30 672 20 Q684 10 696 20 Q708 30 720 20 Q732 10 744 20 Q756 30 768 20 Q780 10 792 20 Q804 30 816 20 Q828 10 840 20 Q852 30 864 20" fill="none" stroke="#d0bcff" stroke-width="8" stroke-linecap="round" clip-path="url(#s3-prog-clip)" />
+    </svg>
+  </div>
+  <script>
+    (function () {
+      const DUR = 77.505306;
+      const scope = document.querySelector('[data-composition-id="skit-03"]');
+      M3Motion.initShapes(scope);
+      GegeInk.apply(scope);
+      const tl = gsap.timeline({ paused: true });
+      GegeBoil.run(tl, ".s3-turb", 0, DUR);
+      CameraStage.progress(tl, "#s3-prog-fill", DUR);
+      // SHOT, POSE, LIP-FLAP, CAPTION MOTION AND BADGE MORPHS GO HERE.
+      window.__timelines["skit-03"] = tl;
+    })();
+  </script>
+</template>

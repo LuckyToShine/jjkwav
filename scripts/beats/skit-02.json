@@ -1,0 +1,1966 @@
+{
+ "skit": "skit-02",
+ "title": "The nonchalant friend.",
+ "subtitle": "Dagon's beach",
+ "audio": {
+  "source": "2.wav",
+  "play": "assets/audio/2-norm.wav",
+  "duration": 62.61551,
+  "sampleRate": 44100,
+  "channels": 2,
+  "loudnorm": "I=-16:TP=-1.5:LRA=11"
+ },
+ "whisper": {
+  "engine": "whisper-cli (whisper.cpp)",
+  "model": "ggml-large-v3-turbo-q5_0",
+  "language": "en",
+  "segments": 33,
+  "words": 206
+ },
+ "fps": 30,
+ "cast": {
+  "MAKI": {
+   "name": "Maki",
+   "fill": "#B8F5B0",
+   "ink": "#175222"
+  },
+  "NAOBITO": {
+   "name": "Naobito",
+   "fill": "#FFD5A1",
+   "ink": "#6B3510"
+  },
+  "TAG": {
+   "name": "Glopsicle",
+   "fill": "#D0BCFF",
+   "ink": "#381E72"
+  }
+ },
+ "counts": {
+  "lines": 33,
+  "words": 206,
+  "pauses": 9,
+  "loudEvents": 1,
+  "shots": 18,
+  "angles": "ABCDEF"
+ },
+ "shots": [
+  {
+   "id": "s2-shot-01",
+   "angle": "A",
+   "start": 0,
+   "duration": 2.5,
+   "lines": [
+    0,
+    1
+   ],
+   "desc": "Bird's-eye: a tiny rowboat alone on an endless flat sea, Maki shaking Naobito awake, 2-tone shikigami fish curses circling"
+  },
+  {
+   "id": "s2-shot-02",
+   "angle": "C",
+   "start": 2.5,
+   "duration": 5.167,
+   "lines": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "desc": "Medium two-shot behind the boat's gunwale (bottom third): Naobito flat on his back, Maki frantic"
+  },
+  {
+   "id": "s2-shot-03",
+   "angle": "E",
+   "start": 7.667,
+   "duration": 2,
+   "lines": [
+    7,
+    8
+   ],
+   "desc": "Dutch low angle: Maki looming, furious hatching, 'NO, YOU TOOL!'"
+  },
+  {
+   "id": "s2-shot-04",
+   "angle": "B",
+   "start": 9.667,
+   "duration": 3.933,
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "desc": "Side-profile wide: the boat on the horizon line; Naobito lies back sipping his gourd flask"
+  },
+  {
+   "id": "s2-shot-05",
+   "angle": "D",
+   "start": 13.6,
+   "duration": 4.5,
+   "lines": [
+    12,
+    13
+   ],
+   "desc": "OTS past Maki's ponytail and glasses: Naobito explains the paddle"
+  },
+  {
+   "id": "s2-shot-06",
+   "angle": "F",
+   "start": 18.1,
+   "duration": 0.4,
+   "lines": [
+    14
+   ],
+   "desc": "Tight solo: Maki, pinpoint pupils"
+  },
+  {
+   "id": "s2-shot-07",
+   "angle": "F",
+   "start": 18.5,
+   "duration": 2.6,
+   "lines": [
+    15
+   ],
+   "desc": "Tight solo: Naobito, squinted and unbothered, the paddle sinking behind him"
+  },
+  {
+   "id": "s2-shot-08",
+   "angle": "C",
+   "start": 21.1,
+   "duration": 4.4,
+   "lines": [
+    16,
+    17
+   ],
+   "desc": "Two-shot behind the gunwale: Maki shaking him by the haori"
+  },
+  {
+   "id": "s2-shot-09",
+   "angle": "A",
+   "start": 25.5,
+   "duration": 2,
+   "lines": [
+    18
+   ],
+   "desc": "Bird's-eye: Naobito floats serenely on his back sipping his flask while the fish curses circle"
+  },
+  {
+   "id": "s2-shot-10",
+   "angle": "E",
+   "start": 27.5,
+   "duration": 2.067,
+   "lines": [
+    19
+   ],
+   "desc": "Dutch whip-pan diving below the boat: endless flat abyss, Dagon waves politely from the sea floor"
+  },
+  {
+   "id": "s2-shot-11",
+   "angle": "C",
+   "start": 29.567,
+   "duration": 5.733,
+   "lines": [
+    20,
+    21
+   ],
+   "desc": "Two-shot behind the gunwale: Naobito calls it corny, Maki scans the horizon"
+  },
+  {
+   "id": "s2-shot-12",
+   "angle": "D",
+   "start": 35.3,
+   "duration": 2,
+   "lines": [
+    22,
+    23
+   ],
+   "desc": "OTS past Naobito's lazily pointing finger: a spiky shape tears through a cracked domain hole in the horizon: Megumi's hair, the 'buoy'"
+  },
+  {
+   "id": "s2-shot-13",
+   "angle": "F",
+   "start": 37.3,
+   "duration": 1.367,
+   "lines": [
+    24
+   ],
+   "desc": "Tight solo: Naobito closes his eyes"
+  },
+  {
+   "id": "s2-shot-14",
+   "angle": "E",
+   "start": 38.667,
+   "duration": 2.667,
+   "lines": [
+    25
+   ],
+   "desc": "Extreme tight two-shot, Dutch: Maki grabs Naobito's collar; behind them Dagon calmly ties on a dinner napkin"
+  },
+  {
+   "id": "s2-shot-15",
+   "angle": "C",
+   "start": 41.333,
+   "duration": 4.967,
+   "lines": [
+    26,
+    27
+   ],
+   "desc": "Two-shot behind the gunwale: 'Biggie Two Scoops'"
+  },
+  {
+   "id": "s2-shot-16",
+   "angle": "B",
+   "start": 46.3,
+   "duration": 2.667,
+   "lines": [
+    28
+   ],
+   "desc": "Side-profile wide: Maki stands in the boat waving both arms at a tiny plane"
+  },
+  {
+   "id": "s2-shot-17",
+   "angle": "D",
+   "start": 48.967,
+   "duration": 7,
+   "lines": [
+    29,
+    30
+   ],
+   "desc": "OTS past Maki: Naobito, embarrassed for her"
+  },
+  {
+   "id": "s2-shot-18",
+   "angle": "F",
+   "start": 55.967,
+   "duration": 6.649,
+   "lines": [
+    31,
+    32
+   ],
+   "desc": "Final freeze: Nanami, waist-deep in the ocean, checks his wristwatch: insert 6:01 PM (overtime)"
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 0,
+   "end": 1.12,
+   "text": "Oh my god!",
+   "caption": "Oh my god!",
+   "words": [
+    {
+     "w": "Oh",
+     "s": 0.2,
+     "e": 0.28
+    },
+    {
+     "w": "my",
+     "s": 0.28,
+     "e": 0.6
+    },
+    {
+     "w": "god!",
+     "s": 0.6,
+     "e": 1.12
+    }
+   ],
+   "cap": {
+    "start": 0,
+    "duration": 1.567
+   },
+   "peak": {
+    "t": 0.767,
+    "db": -15.2
+   }
+  },
+  {
+   "i": 1,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 1.56,
+   "end": 2.52,
+   "text": "Wake up, wake up!",
+   "caption": "Wake up, wake up!",
+   "words": [
+    {
+     "w": "Wake",
+     "s": 1.56,
+     "e": 1.6
+    },
+    {
+     "w": "up,",
+     "s": 1.6,
+     "e": 1.79
+    },
+    {
+     "w": "wake",
+     "s": 1.79,
+     "e": 2.16
+    },
+    {
+     "w": "up!",
+     "s": 2.16,
+     "e": 2.52
+    }
+   ],
+   "cap": {
+    "start": 1.567,
+    "duration": 1
+   },
+   "peak": {
+    "t": 2.433,
+    "db": -10.7
+   }
+  },
+  {
+   "i": 2,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 2.58,
+   "end": 2.72,
+   "text": "What?",
+   "caption": "What?",
+   "words": [
+    {
+     "w": "What?",
+     "s": 2.58,
+     "e": 2.72
+    }
+   ],
+   "cap": {
+    "start": 2.567,
+    "duration": 0.467
+   },
+   "peak": {
+    "t": 2.733,
+    "db": -18.2
+   }
+  },
+  {
+   "i": 3,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 3.04,
+   "end": 3.68,
+   "text": "We fell asleep!",
+   "caption": "We fell asleep!",
+   "words": [
+    {
+     "w": "We",
+     "s": 3.04,
+     "e": 3.09
+    },
+    {
+     "w": "fell",
+     "s": 3.09,
+     "e": 3.25
+    },
+    {
+     "w": "asleep!",
+     "s": 3.25,
+     "e": 3.68
+    }
+   ],
+   "cap": {
+    "start": 3.033,
+    "duration": 0.767
+   },
+   "peak": {
+    "t": 3.2,
+    "db": -13
+   }
+  },
+  {
+   "i": 4,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 3.8,
+   "end": 4.12,
+   "text": "Yeah.",
+   "caption": "Yeah.",
+   "words": [
+    {
+     "w": "Yeah.",
+     "s": 3.8,
+     "e": 4.12
+    }
+   ],
+   "cap": {
+    "start": 3.8,
+    "duration": 0.933
+   },
+   "peak": {
+    "t": 4.067,
+    "db": -23.8
+   }
+  },
+  {
+   "i": 5,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 4.72,
+   "end": 5.74,
+   "text": "That was on purpose.",
+   "caption": "That was on purpose.",
+   "words": [
+    {
+     "w": "That",
+     "s": 4.72,
+     "e": 4.72
+    },
+    {
+     "w": "was",
+     "s": 4.72,
+     "e": 4.88
+    },
+    {
+     "w": "on",
+     "s": 4.88,
+     "e": 4.98
+    },
+    {
+     "w": "purpose.",
+     "s": 4.98,
+     "e": 5.74
+    }
+   ],
+   "cap": {
+    "start": 4.733,
+    "duration": 1.567
+   },
+   "peak": {
+    "t": 5.233,
+    "db": -20.1
+   }
+  },
+  {
+   "i": 6,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 6.3,
+   "end": 7.72,
+   "text": "Well, excuse me while I get back to it.",
+   "caption": "Well, excuse me while I get back to it.",
+   "words": [
+    {
+     "w": "Well,",
+     "s": 6.3,
+     "e": 6.42
+    },
+    {
+     "w": "excuse",
+     "s": 6.42,
+     "e": 6.5
+    },
+    {
+     "w": "me",
+     "s": 6.5,
+     "e": 6.53
+    },
+    {
+     "w": "while",
+     "s": 6.53,
+     "e": 6.82
+    },
+    {
+     "w": "I",
+     "s": 6.82,
+     "e": 6.9
+    },
+    {
+     "w": "get",
+     "s": 6.9,
+     "e": 7.04
+    },
+    {
+     "w": "back",
+     "s": 7.04,
+     "e": 7.27
+    },
+    {
+     "w": "to",
+     "s": 7.27,
+     "e": 7.38
+    },
+    {
+     "w": "it.",
+     "s": 7.38,
+     "e": 7.72
+    }
+   ],
+   "cap": {
+    "start": 6.3,
+    "duration": 1.433
+   },
+   "peak": {
+    "t": 7.067,
+    "db": -18.9
+   }
+  },
+  {
+   "i": 7,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 7.74,
+   "end": 8.56,
+   "text": "No, you tool!",
+   "caption": "No, you tool!",
+   "words": [
+    {
+     "w": "No,",
+     "s": 7.74,
+     "e": 7.97
+    },
+    {
+     "w": "you",
+     "s": 7.97,
+     "e": 8.14
+    },
+    {
+     "w": "tool!",
+     "s": 8.14,
+     "e": 8.56
+    }
+   ],
+   "cap": {
+    "start": 7.733,
+    "duration": 1
+   },
+   "peak": {
+    "t": 8.533,
+    "db": -9.5
+   }
+  },
+  {
+   "i": 8,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 8.74,
+   "end": 9.64,
+   "text": "We drifted out to sea!",
+   "caption": "We drifted out to sea!",
+   "words": [
+    {
+     "w": "We",
+     "s": 8.74,
+     "e": 8.92
+    },
+    {
+     "w": "drifted",
+     "s": 8.92,
+     "e": 9.02
+    },
+    {
+     "w": "out",
+     "s": 9.02,
+     "e": 9.18
+    },
+    {
+     "w": "to",
+     "s": 9.18,
+     "e": 9.34
+    },
+    {
+     "w": "sea!",
+     "s": 9.34,
+     "e": 9.64
+    }
+   ],
+   "cap": {
+    "start": 8.733,
+    "duration": 1
+   },
+   "peak": {
+    "t": 9.2,
+    "db": -17.4
+   }
+  },
+  {
+   "i": 9,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 9.74,
+   "end": 10.42,
+   "text": "Man, chill.",
+   "caption": "Man, chill.",
+   "words": [
+    {
+     "w": "Man,",
+     "s": 9.74,
+     "e": 9.96
+    },
+    {
+     "w": "chill.",
+     "s": 9.96,
+     "e": 10.42
+    }
+   ],
+   "cap": {
+    "start": 9.733,
+    "duration": 1
+   },
+   "peak": {
+    "t": 10.3,
+    "db": -16.7
+   }
+  },
+  {
+   "i": 10,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 10.74,
+   "end": 11.88,
+   "text": "We're on a boat, aren't we?",
+   "caption": "We're on a boat, aren't we?",
+   "words": [
+    {
+     "w": "We're",
+     "s": 10.74,
+     "e": 10.81
+    },
+    {
+     "w": "on",
+     "s": 10.81,
+     "e": 10.86
+    },
+    {
+     "w": "a",
+     "s": 10.86,
+     "e": 10.95
+    },
+    {
+     "w": "boat,",
+     "s": 10.95,
+     "e": 11.2
+    },
+    {
+     "w": "aren't",
+     "s": 11.2,
+     "e": 11.54
+    },
+    {
+     "w": "we?",
+     "s": 11.54,
+     "e": 11.88
+    }
+   ],
+   "cap": {
+    "start": 10.733,
+    "duration": 1.4
+   },
+   "peak": {
+    "t": 11.133,
+    "db": -10.3
+   }
+  },
+  {
+   "i": 11,
+   "speaker": "MAKI",
+   "style": "normal",
+   "start": 12.12,
+   "end": 13.2,
+   "text": "I guess, yeah.",
+   "caption": "I guess, yeah.",
+   "words": [
+    {
+     "w": "I",
+     "s": 12.12,
+     "e": 12.32
+    },
+    {
+     "w": "guess,",
+     "s": 12.32,
+     "e": 12.57
+    },
+    {
+     "w": "yeah.",
+     "s": 12.57,
+     "e": 13.2
+    }
+   ],
+   "cap": {
+    "start": 12.133,
+    "duration": 1.533
+   },
+   "peak": {
+    "t": 12.6,
+    "db": -13.3
+   }
+  },
+  {
+   "i": 12,
+   "speaker": "MAKI",
+   "style": "normal",
+   "start": 13.68,
+   "end": 14.34,
+   "text": "Wait, where's the paddle?",
+   "caption": "Wait, where's the paddle?",
+   "words": [
+    {
+     "w": "Wait,",
+     "s": 13.68,
+     "e": 13.69
+    },
+    {
+     "w": "where's",
+     "s": 13.69,
+     "e": 13.88
+    },
+    {
+     "w": "the",
+     "s": 13.88,
+     "e": 13.91
+    },
+    {
+     "w": "paddle?",
+     "s": 13.91,
+     "e": 14.34
+    }
+   ],
+   "cap": {
+    "start": 13.667,
+    "duration": 0.8
+   },
+   "peak": {
+    "t": 14.267,
+    "db": -18.6
+   }
+  },
+  {
+   "i": 13,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 14.48,
+   "end": 18.16,
+   "text": "Oh, that thing was poking me while I slept, so I think...",
+   "caption": "Oh, that thing was poking me while I slept, so I think…",
+   "words": [
+    {
+     "w": "Oh,",
+     "s": 14.48,
+     "e": 14.69
+    },
+    {
+     "w": "that",
+     "s": 14.69,
+     "e": 14.94
+    },
+    {
+     "w": "thing",
+     "s": 14.94,
+     "e": 15.32
+    },
+    {
+     "w": "was",
+     "s": 15.32,
+     "e": 15.55
+    },
+    {
+     "w": "poking",
+     "s": 15.55,
+     "e": 15.99
+    },
+    {
+     "w": "me",
+     "s": 15.99,
+     "e": 16.28
+    },
+    {
+     "w": "while",
+     "s": 16.28,
+     "e": 16.61
+    },
+    {
+     "w": "I",
+     "s": 16.61,
+     "e": 16.66
+    },
+    {
+     "w": "slept,",
+     "s": 16.66,
+     "e": 17.2
+    },
+    {
+     "w": "so",
+     "s": 17.2,
+     "e": 17.31
+    },
+    {
+     "w": "I",
+     "s": 17.31,
+     "e": 17.36
+    },
+    {
+     "w": "think...",
+     "s": 17.36,
+     "e": 18.16
+    }
+   ],
+   "cap": {
+    "start": 14.467,
+    "duration": 3.7
+   },
+   "peak": {
+    "t": 14.7,
+    "db": -13.5
+   }
+  },
+  {
+   "i": 14,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 18.16,
+   "end": 18.4,
+   "text": "What?",
+   "caption": "What?",
+   "words": [
+    {
+     "w": "What?",
+     "s": 18.16,
+     "e": 18.4
+    }
+   ],
+   "cap": {
+    "start": 18.167,
+    "duration": 0.4
+   },
+   "peak": {
+    "t": 18.267,
+    "db": -13.1
+   }
+  },
+  {
+   "i": 15,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 18.56,
+   "end": 20.02,
+   "text": "Yeah, I threw that thing in the water.",
+   "caption": "Yeah, I threw that thing in the water.",
+   "words": [
+    {
+     "w": "Yeah,",
+     "s": 18.56,
+     "e": 18.72
+    },
+    {
+     "w": "I",
+     "s": 18.72,
+     "e": 18.78
+    },
+    {
+     "w": "threw",
+     "s": 18.78,
+     "e": 18.96
+    },
+    {
+     "w": "that",
+     "s": 18.96,
+     "e": 19.16
+    },
+    {
+     "w": "thing",
+     "s": 19.16,
+     "e": 19.37
+    },
+    {
+     "w": "in",
+     "s": 19.37,
+     "e": 19.46
+    },
+    {
+     "w": "the",
+     "s": 19.46,
+     "e": 19.6
+    },
+    {
+     "w": "water.",
+     "s": 19.6,
+     "e": 20.02
+    }
+   ],
+   "cap": {
+    "start": 18.567,
+    "duration": 2.067
+   },
+   "peak": {
+    "t": 18.933,
+    "db": -18.5
+   }
+  },
+  {
+   "i": 16,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 21.16,
+   "end": 23.6,
+   "text": "Bro, stop. Stop. You're doing too much.",
+   "caption": "Bro, stop. Stop. You're doing too much.",
+   "words": [
+    {
+     "w": "Bro,",
+     "s": 21.16,
+     "e": 21.4
+    },
+    {
+     "w": "stop.",
+     "s": 21.4,
+     "e": 22.31
+    },
+    {
+     "w": "Stop.",
+     "s": 22.31,
+     "e": 22.86
+    },
+    {
+     "w": "You're",
+     "s": 22.86,
+     "e": 23.08
+    },
+    {
+     "w": "doing",
+     "s": 23.08,
+     "e": 23.32
+    },
+    {
+     "w": "too",
+     "s": 23.32,
+     "e": 23.33
+    },
+    {
+     "w": "much.",
+     "s": 23.33,
+     "e": 23.6
+    }
+   ],
+   "cap": {
+    "start": 21.167,
+    "duration": 2.5
+   },
+   "peak": {
+    "t": 21.133,
+    "db": -13.8
+   }
+  },
+  {
+   "i": 17,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 23.66,
+   "end": 25.46,
+   "text": "What is the matter with you? We're gonna die out here!",
+   "caption": "What is the matter with you? We're gonna die out here!",
+   "words": [
+    {
+     "w": "What",
+     "s": 23.66,
+     "e": 23.76
+    },
+    {
+     "w": "is",
+     "s": 23.76,
+     "e": 23.84
+    },
+    {
+     "w": "the",
+     "s": 23.84,
+     "e": 23.87
+    },
+    {
+     "w": "matter",
+     "s": 23.87,
+     "e": 24.01
+    },
+    {
+     "w": "with",
+     "s": 24.01,
+     "e": 24.12
+    },
+    {
+     "w": "you?",
+     "s": 24.12,
+     "e": 24.34
+    },
+    {
+     "w": "We're",
+     "s": 24.34,
+     "e": 24.57
+    },
+    {
+     "w": "gonna",
+     "s": 24.57,
+     "e": 24.81
+    },
+    {
+     "w": "die",
+     "s": 24.81,
+     "e": 24.87
+    },
+    {
+     "w": "out",
+     "s": 24.87,
+     "e": 25.07
+    },
+    {
+     "w": "here!",
+     "s": 25.07,
+     "e": 25.46
+    }
+   ],
+   "cap": {
+    "start": 23.667,
+    "duration": 1.9
+   },
+   "peak": {
+    "t": 25,
+    "db": -12.2
+   }
+  },
+  {
+   "i": 18,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 25.58,
+   "end": 27.56,
+   "text": "It's really not that deep, man, I promise you.",
+   "caption": "It's really not that deep, man, I promise you.",
+   "words": [
+    {
+     "w": "It's",
+     "s": 25.58,
+     "e": 25.79
+    },
+    {
+     "w": "really",
+     "s": 25.79,
+     "e": 25.94
+    },
+    {
+     "w": "not",
+     "s": 25.94,
+     "e": 26.09
+    },
+    {
+     "w": "that",
+     "s": 26.09,
+     "e": 26.29
+    },
+    {
+     "w": "deep,",
+     "s": 26.29,
+     "e": 26.58
+    },
+    {
+     "w": "man,",
+     "s": 26.58,
+     "e": 26.81
+    },
+    {
+     "w": "I",
+     "s": 26.81,
+     "e": 26.87
+    },
+    {
+     "w": "promise",
+     "s": 26.87,
+     "e": 27.21
+    },
+    {
+     "w": "you.",
+     "s": 27.21,
+     "e": 27.56
+    }
+   ],
+   "cap": {
+    "start": 25.567,
+    "duration": 2
+   },
+   "peak": {
+    "t": 25.9,
+    "db": -18.7
+   }
+  },
+  {
+   "i": 19,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 27.56,
+   "end": 29.52,
+   "text": "It's the ocean! It is that deep!",
+   "caption": "It's the ocean! It is that deep!",
+   "words": [
+    {
+     "w": "It's",
+     "s": 27.56,
+     "e": 27.77
+    },
+    {
+     "w": "the",
+     "s": 27.77,
+     "e": 27.88
+    },
+    {
+     "w": "ocean!",
+     "s": 27.88,
+     "e": 28.28
+    },
+    {
+     "w": "It",
+     "s": 28.28,
+     "e": 28.44
+    },
+    {
+     "w": "is",
+     "s": 28.44,
+     "e": 28.6
+    },
+    {
+     "w": "that",
+     "s": 28.6,
+     "e": 28.77
+    },
+    {
+     "w": "deep!",
+     "s": 28.77,
+     "e": 29.52
+    }
+   ],
+   "cap": {
+    "start": 27.567,
+    "duration": 2.067
+   },
+   "peak": {
+    "t": 27.967,
+    "db": -10.9
+   }
+  },
+  {
+   "i": 20,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 29.62,
+   "end": 32.18,
+   "text": "Oh, you're so corny, man. That was a cornball response.",
+   "caption": "Oh, you're so corny, man. That was a cornball response.",
+   "words": [
+    {
+     "w": "Oh,",
+     "s": 29.72,
+     "e": 29.83
+    },
+    {
+     "w": "you're",
+     "s": 29.83,
+     "e": 30.12
+    },
+    {
+     "w": "so",
+     "s": 30.12,
+     "e": 30.22
+    },
+    {
+     "w": "corny,",
+     "s": 30.22,
+     "e": 30.57
+    },
+    {
+     "w": "man.",
+     "s": 30.57,
+     "e": 30.83
+    },
+    {
+     "w": "That",
+     "s": 30.83,
+     "e": 31.12
+    },
+    {
+     "w": "was",
+     "s": 31.12,
+     "e": 31.25
+    },
+    {
+     "w": "a",
+     "s": 31.25,
+     "e": 31.41
+    },
+    {
+     "w": "cornball",
+     "s": 31.41,
+     "e": 31.65
+    },
+    {
+     "w": "response.",
+     "s": 31.65,
+     "e": 32.18
+    }
+   ],
+   "cap": {
+    "start": 29.633,
+    "duration": 2.733
+   },
+   "peak": {
+    "t": 31.133,
+    "db": -25.2
+   }
+  },
+  {
+   "i": 21,
+   "speaker": "MAKI",
+   "style": "normal",
+   "start": 32.38,
+   "end": 34.74,
+   "text": "Just shut up and help me look for signs of civilization.",
+   "caption": "Just shut up and help me look for signs of civilization.",
+   "words": [
+    {
+     "w": "Just",
+     "s": 32.38,
+     "e": 32.58
+    },
+    {
+     "w": "shut",
+     "s": 32.58,
+     "e": 32.6
+    },
+    {
+     "w": "up",
+     "s": 32.6,
+     "e": 32.7
+    },
+    {
+     "w": "and",
+     "s": 32.7,
+     "e": 32.86
+    },
+    {
+     "w": "help",
+     "s": 32.86,
+     "e": 33.07
+    },
+    {
+     "w": "me",
+     "s": 33.07,
+     "e": 33.17
+    },
+    {
+     "w": "look",
+     "s": 33.17,
+     "e": 33.38
+    },
+    {
+     "w": "for",
+     "s": 33.38,
+     "e": 33.53
+    },
+    {
+     "w": "signs",
+     "s": 33.53,
+     "e": 33.6
+    },
+    {
+     "w": "of",
+     "s": 33.6,
+     "e": 34.18
+    },
+    {
+     "w": "civilization.",
+     "s": 34.18,
+     "e": 34.74
+    }
+   ],
+   "cap": {
+    "start": 32.367,
+    "duration": 2.967
+   },
+   "peak": {
+    "t": 33.3,
+    "db": -11.2
+   }
+  },
+  {
+   "i": 22,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 35.36,
+   "end": 36.36,
+   "text": "I think I saw a buoy.",
+   "caption": "I think I saw a buoy.",
+   "words": [
+    {
+     "w": "I",
+     "s": 35.36,
+     "e": 35.36
+    },
+    {
+     "w": "think",
+     "s": 35.36,
+     "e": 35.36
+    },
+    {
+     "w": "I",
+     "s": 35.36,
+     "e": 35.56
+    },
+    {
+     "w": "saw",
+     "s": 35.56,
+     "e": 35.62
+    },
+    {
+     "w": "a",
+     "s": 35.62,
+     "e": 35.71
+    },
+    {
+     "w": "buoy.",
+     "s": 35.71,
+     "e": 36.36
+    }
+   ],
+   "cap": {
+    "start": 35.367,
+    "duration": 1.167
+   },
+   "peak": {
+    "t": 35.933,
+    "db": -18.6
+   }
+  },
+  {
+   "i": 23,
+   "speaker": "MAKI",
+   "style": "normal",
+   "start": 36.54,
+   "end": 37.3,
+   "text": "Wait, you saw a buoy? Where?",
+   "caption": "Wait, you saw a buoy? Where?",
+   "words": [
+    {
+     "w": "Wait,",
+     "s": 36.54,
+     "e": 36.65
+    },
+    {
+     "w": "you",
+     "s": 36.65,
+     "e": 36.74
+    },
+    {
+     "w": "saw",
+     "s": 36.74,
+     "e": 36.75
+    },
+    {
+     "w": "a",
+     "s": 36.75,
+     "e": 36.78
+    },
+    {
+     "w": "buoy?",
+     "s": 36.78,
+     "e": 37.01
+    },
+    {
+     "w": "Where?",
+     "s": 37.01,
+     "e": 37.3
+    }
+   ],
+   "cap": {
+    "start": 36.533,
+    "duration": 0.833
+   },
+   "peak": {
+    "t": 37.267,
+    "db": -15
+   }
+  },
+  {
+   "i": 24,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 37.36,
+   "end": 38.68,
+   "text": "Buoy, shut the hell up and let me sleep.",
+   "caption": "Boy, shut the hell up and let me sleep.",
+   "words": [
+    {
+     "w": "Buoy,",
+     "s": 37.36,
+     "e": 37.57
+    },
+    {
+     "w": "shut",
+     "s": 37.57,
+     "e": 37.66
+    },
+    {
+     "w": "the",
+     "s": 37.66,
+     "e": 37.77
+    },
+    {
+     "w": "hell",
+     "s": 37.77,
+     "e": 37.96
+    },
+    {
+     "w": "up",
+     "s": 37.96,
+     "e": 37.99
+    },
+    {
+     "w": "and",
+     "s": 37.99,
+     "e": 38.1
+    },
+    {
+     "w": "let",
+     "s": 38.1,
+     "e": 38.21
+    },
+    {
+     "w": "me",
+     "s": 38.21,
+     "e": 38.28
+    },
+    {
+     "w": "sleep.",
+     "s": 38.28,
+     "e": 38.68
+    }
+   ],
+   "cap": {
+    "start": 37.367,
+    "duration": 1.367
+   },
+   "peak": {
+    "t": 37.533,
+    "db": -17.3
+   }
+  },
+  {
+   "i": 25,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 38.72,
+   "end": 41.26,
+   "text": "I'm about five seconds from eating you!",
+   "caption": "I'm about five seconds from eating you!",
+   "words": [
+    {
+     "w": "I'm",
+     "s": 38.72,
+     "e": 38.95
+    },
+    {
+     "w": "about",
+     "s": 38.95,
+     "e": 39.32
+    },
+    {
+     "w": "five",
+     "s": 39.32,
+     "e": 39.54
+    },
+    {
+     "w": "seconds",
+     "s": 39.54,
+     "e": 39.92
+    },
+    {
+     "w": "from",
+     "s": 39.92,
+     "e": 40.52
+    },
+    {
+     "w": "eating",
+     "s": 40.52,
+     "e": 40.89
+    },
+    {
+     "w": "you!",
+     "s": 40.89,
+     "e": 41.26
+    }
+   ],
+   "cap": {
+    "start": 38.733,
+    "duration": 2.667
+   },
+   "peak": {
+    "t": 40.767,
+    "db": -8.4
+   }
+  },
+  {
+   "i": 26,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 41.4,
+   "end": 44.1,
+   "text": "Damn, Biggie Two Scoops. We've only been stranded for like a minute.",
+   "caption": "Damn, Biggie Two Scoops. We've only been stranded for like a minute.",
+   "words": [
+    {
+     "w": "Damn,",
+     "s": 41.4,
+     "e": 41.62
+    },
+    {
+     "w": "Biggie",
+     "s": 41.62,
+     "e": 42
+    },
+    {
+     "w": "Two",
+     "s": 42,
+     "e": 42.11
+    },
+    {
+     "w": "Scoops.",
+     "s": 42.11,
+     "e": 42.64
+    },
+    {
+     "w": "We've",
+     "s": 42.64,
+     "e": 42.84
+    },
+    {
+     "w": "only",
+     "s": 42.84,
+     "e": 42.99
+    },
+    {
+     "w": "been",
+     "s": 42.99,
+     "e": 43.2
+    },
+    {
+     "w": "stranded",
+     "s": 43.2,
+     "e": 43.44
+    },
+    {
+     "w": "for",
+     "s": 43.44,
+     "e": 43.57
+    },
+    {
+     "w": "like",
+     "s": 43.57,
+     "e": 43.71
+    },
+    {
+     "w": "a",
+     "s": 43.71,
+     "e": 43.73
+    },
+    {
+     "w": "minute.",
+     "s": 43.73,
+     "e": 44.1
+    }
+   ],
+   "cap": {
+    "start": 41.4,
+    "duration": 2.867
+   },
+   "peak": {
+    "t": 41.4,
+    "db": -12.3
+   }
+  },
+  {
+   "i": 27,
+   "speaker": "MAKI",
+   "style": "normal",
+   "start": 44.28,
+   "end": 45.34,
+   "text": "Oh my god, I need new friends.",
+   "caption": "Oh my god, I need new friends.",
+   "words": [
+    {
+     "w": "Oh",
+     "s": 44.28,
+     "e": 44.28
+    },
+    {
+     "w": "my",
+     "s": 44.28,
+     "e": 44.41
+    },
+    {
+     "w": "god,",
+     "s": 44.41,
+     "e": 44.5
+    },
+    {
+     "w": "I",
+     "s": 44.5,
+     "e": 44.54
+    },
+    {
+     "w": "need",
+     "s": 44.54,
+     "e": 44.72
+    },
+    {
+     "w": "new",
+     "s": 44.72,
+     "e": 44.88
+    },
+    {
+     "w": "friends.",
+     "s": 44.88,
+     "e": 45.34
+    }
+   ],
+   "cap": {
+    "start": 44.267,
+    "duration": 1.667
+   },
+   "peak": {
+    "t": 44.667,
+    "db": -19.8
+   }
+  },
+  {
+   "i": 28,
+   "speaker": "MAKI",
+   "style": "shout",
+   "start": 46.38,
+   "end": 48.92,
+   "text": "Wait, hey! Hey, Blaine! Hey! Hey! Down here!",
+   "caption": "Wait, hey! Hey, plane! Hey! Hey! Down here!",
+   "words": [
+    {
+     "w": "Wait,",
+     "s": 46.38,
+     "e": 46.38
+    },
+    {
+     "w": "hey!",
+     "s": 46.38,
+     "e": 46.72
+    },
+    {
+     "w": "Hey,",
+     "s": 46.72,
+     "e": 46.98
+    },
+    {
+     "w": "Blaine!",
+     "s": 46.98,
+     "e": 47.46
+    },
+    {
+     "w": "Hey!",
+     "s": 47.46,
+     "e": 48.17
+    },
+    {
+     "w": "Hey!",
+     "s": 48.17,
+     "e": 48.55
+    },
+    {
+     "w": "Down",
+     "s": 48.55,
+     "e": 48.62
+    },
+    {
+     "w": "here!",
+     "s": 48.62,
+     "e": 48.92
+    }
+   ],
+   "cap": {
+    "start": 46.367,
+    "duration": 2.667
+   },
+   "peak": {
+    "t": 48.767,
+    "db": -10.9
+   }
+  },
+  {
+   "i": 29,
+   "speaker": "NAOBITO",
+   "style": "normal",
+   "start": 49.04,
+   "end": 51.88,
+   "text": "Bro, bro, stop calling for help. Like, that's embarrassing.",
+   "caption": "Bro, bro, stop calling for help. Like, that's embarrassing.",
+   "words": [
+    {
+     "w": "Bro,",
+     "s": 49.04,
+     "e": 49.27
+    },
+    {
+     "w": "bro,",
+     "s": 49.27,
+     "e": 49.64
+    },
+    {
+     "w": "stop",
+     "s": 49.64,
+     "e": 49.85
+    },
+    {
+     "w": "calling",
+     "s": 49.85,
+     "e": 50.24
+    },
+    {
+     "w": "for",
+     "s": 50.24,
+     "e": 50.52
+    },
+    {
+     "w": "help.",
+     "s": 50.52,
+     "e": 51.04
+    },
+    {
+     "w": "Like,",
+     "s": 51.04,
+     "e": 51.22
+    },
+    {
+     "w": "that's",
+     "s": 51.22,
+     "e": 51.4
+    },
+    {
+     "w": "embarrassing.",
+     "s": 51.4,
+     "e": 51.88
+    }
+   ],
+   "cap": {
+    "start": 49.033,
+    "duration": 3.067
+   },
+   "peak": {
+    "t": 49.267,
+    "db": -13.4
+   }
+  },
+  {
+   "i": 30,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 52.1,
+   "end": 53.24,
+   "text": "Like, I'm embarrassed for you.",
+   "caption": "Like, I'm embarrassed for you.",
+   "words": [
+    {
+     "w": "Like,",
+     "s": 52.1,
+     "e": 52.19
+    },
+    {
+     "w": "I'm",
+     "s": 52.19,
+     "e": 52.36
+    },
+    {
+     "w": "embarrassed",
+     "s": 52.36,
+     "e": 52.79
+    },
+    {
+     "w": "for",
+     "s": 52.79,
+     "e": 52.93
+    },
+    {
+     "w": "you.",
+     "s": 52.93,
+     "e": 53.24
+    }
+   ],
+   "cap": {
+    "start": 52.1,
+    "duration": 1.733
+   },
+   "peak": {
+    "t": 52.567,
+    "db": -18.6
+   }
+  },
+  {
+   "i": 31,
+   "speaker": "NAOBITO",
+   "style": "deadpan",
+   "start": 56.02,
+   "end": 58.72,
+   "text": "I don't even care, for real. I'm just not worried about it.",
+   "caption": "I don't even care, for real. I'm just not worried about it.",
+   "words": [
+    {
+     "w": "I",
+     "s": 56.02,
+     "e": 56.02
+    },
+    {
+     "w": "don't",
+     "s": 56.02,
+     "e": 56.02
+    },
+    {
+     "w": "even",
+     "s": 56.02,
+     "e": 56.02
+    },
+    {
+     "w": "care,",
+     "s": 56.02,
+     "e": 56.22
+    },
+    {
+     "w": "for",
+     "s": 56.22,
+     "e": 56.31
+    },
+    {
+     "w": "real.",
+     "s": 56.31,
+     "e": 57.22
+    },
+    {
+     "w": "I'm",
+     "s": 57.22,
+     "e": 57.52
+    },
+    {
+     "w": "just",
+     "s": 57.52,
+     "e": 57.73
+    },
+    {
+     "w": "not",
+     "s": 57.73,
+     "e": 57.85
+    },
+    {
+     "w": "worried",
+     "s": 57.85,
+     "e": 58.2
+    },
+    {
+     "w": "about",
+     "s": 58.2,
+     "e": 58.43
+    },
+    {
+     "w": "it.",
+     "s": 58.43,
+     "e": 58.72
+    }
+   ],
+   "cap": {
+    "start": 56.033,
+    "duration": 3.2
+   },
+   "peak": {
+    "t": 58.267,
+    "db": -14.3
+   }
+  },
+  {
+   "i": 32,
+   "speaker": "TAG",
+   "style": "normal",
+   "start": 59.24,
+   "end": 61.36,
+   "text": "Glopsicle!",
+   "caption": "(Glopsicle!)",
+   "words": [
+    {
+     "w": "Glopsicle!",
+     "s": 59.45,
+     "e": 61.36
+    }
+   ],
+   "cap": {
+    "start": 59.233,
+    "duration": 3.333
+   },
+   "peak": {
+    "t": 60.933,
+    "db": -11
+   }
+  }
+ ],
+ "pauses": [
+  {
+   "after": 0,
+   "start": 1.12,
+   "end": 1.56,
+   "len": 0.44
+  },
+  {
+   "after": 4,
+   "start": 4.12,
+   "end": 4.72,
+   "len": 0.6
+  },
+  {
+   "after": 5,
+   "start": 5.74,
+   "end": 6.3,
+   "len": 0.56
+  },
+  {
+   "after": 11,
+   "start": 13.2,
+   "end": 13.68,
+   "len": 0.48
+  },
+  {
+   "after": 15,
+   "start": 20.02,
+   "end": 21.16,
+   "len": 1.14
+  },
+  {
+   "after": 21,
+   "start": 34.74,
+   "end": 35.36,
+   "len": 0.62
+  },
+  {
+   "after": 27,
+   "start": 45.34,
+   "end": 46.38,
+   "len": 1.04
+  },
+  {
+   "after": 30,
+   "start": 53.24,
+   "end": 56.02,
+   "len": 2.78
+  },
+  {
+   "after": 31,
+   "start": 58.72,
+   "end": 59.24,
+   "len": 0.52
+  }
+ ],
+ "loudEvents": [
+  {
+   "start": 20.4,
+   "end": 21.033,
+   "peak": 20.6,
+   "peakDb": -10.9
+  }
+ ]
+}

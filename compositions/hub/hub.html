@@ -1,0 +1,18 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+  </style>
+  <div id="root" class="jjk-frame" data-composition-id="hub" data-width="1080" data-height="1920">
+    <div id="hub-title" class="clip jjk-title" data-start="0" data-duration="6" style="position: absolute; left: 108px; top: 860px; width: 864px; text-align: center">jjkwav</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#hub-title", { y: 40 }, { y: 0, duration: 0.6, ease: "back.out(1.7)" }, 0);
+      window.__timelines["hub"] = tl;
+    })();
+  </script>
+</template>

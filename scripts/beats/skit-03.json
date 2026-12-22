@@ -1,0 +1,1991 @@
+{
+ "skit": "skit-03",
+ "title": "That one friend that's just kind of evil.",
+ "subtitle": "Geto's third year",
+ "audio": {
+  "source": "3.wav",
+  "play": "assets/audio/3-norm.wav",
+  "duration": 77.505306,
+  "sampleRate": 44100,
+  "channels": 2,
+  "loudnorm": "I=-16:TP=-1.5:LRA=11"
+ },
+ "whisper": {
+  "engine": "whisper-cli (whisper.cpp)",
+  "model": "ggml-large-v3-turbo-q5_0",
+  "language": "en",
+  "segments": 11,
+  "words": 177
+ },
+ "fps": 30,
+ "cast": {
+  "GOJO": {
+   "name": "Gojo",
+   "fill": "#A6DCFF",
+   "ink": "#143A73"
+  },
+  "GETO": {
+   "name": "Geto",
+   "fill": "#D4BAFF",
+   "ink": "#36186E"
+  },
+  "SHOKO": {
+   "name": "Shoko",
+   "fill": "#FFC2D1",
+   "ink": "#6B1D36"
+  },
+  "WAITRESS": {
+   "name": "Waitress",
+   "fill": "#FFE6A8",
+   "ink": "#6B4A10"
+  },
+  "TAG": {
+   "name": "Glopsicle",
+   "fill": "#D0BCFF",
+   "ink": "#381E72"
+  }
+ },
+ "counts": {
+  "lines": 31,
+  "words": 209,
+  "pauses": 6,
+  "loudEvents": 2,
+  "shots": 24,
+  "angles": "ABCDEF"
+ },
+ "shots": [
+  {
+   "id": "s3-shot-01",
+   "angle": "B",
+   "start": 0,
+   "duration": 3.033,
+   "lines": [
+    0
+   ],
+   "desc": "Side-profile wide: sunny diner booth, school uniforms, pancake stacks, all three smiling; Gojo tells the piano/fish joke"
+  },
+  {
+   "id": "s3-shot-02",
+   "angle": "F",
+   "start": 3.033,
+   "duration": 4.333,
+   "lines": [
+    1
+   ],
+   "desc": "Hard snap to tight solo: Geto's bang drops across his face, ink kage slashes his eyes, the pendant lamp clicks out"
+  },
+  {
+   "id": "s3-shot-03",
+   "angle": "C",
+   "start": 7.367,
+   "duration": 1.267,
+   "lines": [
+    2
+   ],
+   "desc": "Medium two-shot behind the booth table (pancakes across the bottom third): Gojo recoils"
+  },
+  {
+   "id": "s3-shot-04",
+   "angle": "D",
+   "start": 8.633,
+   "duration": 5.633,
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "desc": "OTS past Gojo's hair: Geto, serene, too polite"
+  },
+  {
+   "id": "s3-shot-05",
+   "angle": "C",
+   "start": 14.267,
+   "duration": 3.733,
+   "lines": [
+    6
+   ],
+   "desc": "Two-shot: Gojo and Shoko stage an intervention"
+  },
+  {
+   "id": "s3-shot-06",
+   "angle": "F",
+   "start": 18,
+   "duration": 0.867,
+   "lines": [
+    7
+   ],
+   "desc": "Snap tight solo: Geto, 'Yes?'"
+  },
+  {
+   "id": "s3-shot-07",
+   "angle": "D",
+   "start": 18.867,
+   "duration": 6,
+   "lines": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "desc": "OTS past Geto's long bang and ear gauge: Gojo and Shoko explain"
+  },
+  {
+   "id": "s3-shot-08",
+   "angle": "E",
+   "start": 24.867,
+   "duration": 1.167,
+   "lines": [
+    12
+   ],
+   "desc": "Dutch low angle: Geto, hair now loose and wild, 'Simply preposterous'"
+  },
+  {
+   "id": "s3-shot-09",
+   "angle": "C",
+   "start": 26.033,
+   "duration": 3,
+   "lines": [
+    13
+   ],
+   "desc": "Two-shot: Shoko deadpan, cigarette smoke curl"
+  },
+  {
+   "id": "s3-shot-10",
+   "angle": "E",
+   "start": 29.033,
+   "duration": 3.133,
+   "lines": [
+    14
+   ],
+   "desc": "Dutch: Geto now in monk kesa robes"
+  },
+  {
+   "id": "s3-shot-11",
+   "angle": "D",
+   "start": 32.167,
+   "duration": 5.633,
+   "lines": [
+    15,
+    16
+   ],
+   "desc": "OTS past Shoko's bob: Geto swirling red wine at breakfast"
+  },
+  {
+   "id": "s3-shot-12",
+   "angle": "A",
+   "start": 37.8,
+   "duration": 2.633,
+   "lines": [
+    17
+   ],
+   "desc": "Bird's-eye of the table: pancakes, the wine glass, an empty plate where the eggs Benedict should be"
+  },
+  {
+   "id": "s3-shot-13",
+   "angle": "E",
+   "start": 40.433,
+   "duration": 1.5,
+   "lines": [
+    18
+   ],
+   "desc": "Low angle: a silent cult congregation now fills the booth behind Geto"
+  },
+  {
+   "id": "s3-shot-14",
+   "angle": "F",
+   "start": 41.933,
+   "duration": 0.633,
+   "lines": [
+    19
+   ],
+   "desc": "Tight solo: Gojo, sweat drop, 'Mortal?'"
+  },
+  {
+   "id": "s3-shot-15",
+   "angle": "C",
+   "start": 42.567,
+   "duration": 7.233,
+   "lines": [
+    20,
+    21
+   ],
+   "desc": "Two-shot: Shoko lists the genres, Gojo nods"
+  },
+  {
+   "id": "s3-shot-16",
+   "angle": "D",
+   "start": 49.8,
+   "duration": 2,
+   "lines": [
+    22
+   ],
+   "desc": "OTS past Gojo's shoulder: Geto rises"
+  },
+  {
+   "id": "s3-shot-17",
+   "angle": "E",
+   "start": 51.8,
+   "duration": 5.567,
+   "lines": [
+    23
+   ],
+   "desc": "Manic cross-hatched manga close-up: Geto, 'GUARD! SEIZE THIS PROLETARIAN'"
+  },
+  {
+   "id": "s3-shot-18",
+   "angle": "B",
+   "start": 57.367,
+   "duration": 2.133,
+   "lines": [
+    24,
+    25
+   ],
+   "desc": "Side-profile wide: Geto stands on the booth seat pointing; the cultists stand"
+  },
+  {
+   "id": "s3-shot-19",
+   "angle": "C",
+   "start": 59.5,
+   "duration": 4.933,
+   "lines": [],
+   "desc": "Deadpan two-shot in silence: Gojo and Shoko glance sideways at each other with dot eyes, then go back to chewing pancakes"
+  },
+  {
+   "id": "s3-shot-20",
+   "angle": "B",
+   "start": 64.433,
+   "duration": 1.4,
+   "lines": [
+    26
+   ],
+   "desc": "Side-profile wide: the waitress sets down the eggs Benedict"
+  },
+  {
+   "id": "s3-shot-21",
+   "angle": "F",
+   "start": 65.833,
+   "duration": 4.767,
+   "lines": [
+    27
+   ],
+   "desc": "Tight solo: Geto tastes it, 'exquisite'"
+  },
+  {
+   "id": "s3-shot-22",
+   "angle": "C",
+   "start": 70.6,
+   "duration": 2.2,
+   "lines": [
+    28,
+    29
+   ],
+   "desc": "Two-shot: Shoko, 'Okay.'"
+  },
+  {
+   "id": "s3-shot-23",
+   "angle": "F",
+   "start": 72.8,
+   "duration": 2.7,
+   "lines": [
+    30
+   ],
+   "desc": "Years later, same booth: Geto laughs again; tight zoom reveals the stitches across his forehead"
+  },
+  {
+   "id": "s3-shot-24",
+   "angle": "F",
+   "start": 75.5,
+   "duration": 2.005,
+   "lines": [],
+   "desc": "Final insert: Gojo's hand; his fork drops in the silence"
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 0,
+   "end": 3.04,
+   "text": "and then i told him i said you can tune a piano but you can't tune a fish",
+   "caption": "And then I told him, I said, “You can tune a piano, but you can't tune a fish.”",
+   "words": [
+    {
+     "w": "and",
+     "s": 0.01,
+     "e": 0.2
+    },
+    {
+     "w": "then",
+     "s": 0.2,
+     "e": 0.42
+    },
+    {
+     "w": "i",
+     "s": 0.42,
+     "e": 0.45
+    },
+    {
+     "w": "told",
+     "s": 0.45,
+     "e": 0.67
+    },
+    {
+     "w": "him",
+     "s": 0.67,
+     "e": 0.85
+    },
+    {
+     "w": "i",
+     "s": 0.85,
+     "e": 0.9
+    },
+    {
+     "w": "said",
+     "s": 0.9,
+     "e": 1.15
+    },
+    {
+     "w": "you",
+     "s": 1.15,
+     "e": 1.3
+    },
+    {
+     "w": "can",
+     "s": 1.3,
+     "e": 1.47
+    },
+    {
+     "w": "tune",
+     "s": 1.47,
+     "e": 1.7
+    },
+    {
+     "w": "a",
+     "s": 1.7,
+     "e": 1.75
+    },
+    {
+     "w": "piano",
+     "s": 1.75,
+     "e": 2.2
+    },
+    {
+     "w": "but",
+     "s": 2.2,
+     "e": 2.22
+    },
+    {
+     "w": "you",
+     "s": 2.22,
+     "e": 2.36
+    },
+    {
+     "w": "can't",
+     "s": 2.36,
+     "e": 2.66
+    },
+    {
+     "w": "tune",
+     "s": 2.66,
+     "e": 2.78
+    },
+    {
+     "w": "a",
+     "s": 2.78,
+     "e": 2.82
+    },
+    {
+     "w": "fish",
+     "s": 2.82,
+     "e": 3.04
+    }
+   ],
+   "cap": {
+    "start": 0,
+    "duration": 3.1
+   },
+   "peak": {
+    "t": 2.5,
+    "db": -11.8
+   }
+  },
+  {
+   "i": 1,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 3.1,
+   "end": 7.3,
+   "text": "(an unsettling laugh)",
+   "caption": "(an unsettling laugh)",
+   "words": [
+    {
+     "w": "ha",
+     "s": 3.083,
+     "e": 3.223
+    },
+    {
+     "w": "ha",
+     "s": 3.283,
+     "e": 3.423
+    },
+    {
+     "w": "ha",
+     "s": 3.483,
+     "e": 3.623
+    },
+    {
+     "w": "ha",
+     "s": 3.65,
+     "e": 3.79
+    },
+    {
+     "w": "ha",
+     "s": 3.783,
+     "e": 3.923
+    },
+    {
+     "w": "ha",
+     "s": 3.917,
+     "e": 4.057
+    },
+    {
+     "w": "ha",
+     "s": 4.117,
+     "e": 4.257
+    },
+    {
+     "w": "ha",
+     "s": 4.283,
+     "e": 4.423
+    },
+    {
+     "w": "ha",
+     "s": 4.45,
+     "e": 4.59
+    },
+    {
+     "w": "ha",
+     "s": 4.617,
+     "e": 4.757
+    },
+    {
+     "w": "ha",
+     "s": 4.783,
+     "e": 4.923
+    },
+    {
+     "w": "ha",
+     "s": 4.983,
+     "e": 5.123
+    },
+    {
+     "w": "ha",
+     "s": 5.183,
+     "e": 5.323
+    },
+    {
+     "w": "ha",
+     "s": 5.35,
+     "e": 5.49
+    },
+    {
+     "w": "ha",
+     "s": 5.583,
+     "e": 5.723
+    },
+    {
+     "w": "ha",
+     "s": 5.917,
+     "e": 6.057
+    },
+    {
+     "w": "ha",
+     "s": 6.083,
+     "e": 6.223
+    }
+   ],
+   "cap": {
+    "start": 3.1,
+    "duration": 4.333
+   },
+   "peak": {
+    "t": 3.533,
+    "db": -12.1
+   }
+  },
+  {
+   "i": 2,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 7.44,
+   "end": 8.64,
+   "text": "What the hell was that?",
+   "caption": "What the hell was that?",
+   "words": [
+    {
+     "w": "What",
+     "s": 7.5,
+     "e": 7.5
+    },
+    {
+     "w": "the",
+     "s": 7.5,
+     "e": 7.5
+    },
+    {
+     "w": "hell",
+     "s": 7.5,
+     "e": 7.6
+    },
+    {
+     "w": "was",
+     "s": 7.6,
+     "e": 7.9
+    },
+    {
+     "w": "that?",
+     "s": 7.9,
+     "e": 8.6
+    }
+   ],
+   "cap": {
+    "start": 7.433,
+    "duration": 1.267
+   },
+   "peak": {
+    "t": 8.433,
+    "db": -17.6
+   }
+  },
+  {
+   "i": 3,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 8.7,
+   "end": 9.96,
+   "text": "Whatever do you mean?",
+   "caption": "Whatever do you mean?",
+   "words": [
+    {
+     "w": "Whatever",
+     "s": 8.7,
+     "e": 9.14
+    },
+    {
+     "w": "do",
+     "s": 9.14,
+     "e": 9.27
+    },
+    {
+     "w": "you",
+     "s": 9.27,
+     "e": 9.47
+    },
+    {
+     "w": "mean?",
+     "s": 9.47,
+     "e": 9.96
+    }
+   ],
+   "cap": {
+    "start": 8.7,
+    "duration": 1.667
+   },
+   "peak": {
+    "t": 8.8,
+    "db": -13.1
+   }
+  },
+  {
+   "i": 4,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 10.38,
+   "end": 12.5,
+   "text": "Your tale was humorous.",
+   "caption": "Your tale was humorous.",
+   "words": [
+    {
+     "w": "Your",
+     "s": 10.38,
+     "e": 10.42
+    },
+    {
+     "w": "tale",
+     "s": 10.42,
+     "e": 10.88
+    },
+    {
+     "w": "was",
+     "s": 10.88,
+     "e": 11.23
+    },
+    {
+     "w": "humorous.",
+     "s": 11.23,
+     "e": 12.5
+    }
+   ],
+   "cap": {
+    "start": 10.367,
+    "duration": 2.233
+   },
+   "peak": {
+    "t": 11.033,
+    "db": -15
+   }
+  },
+  {
+   "i": 5,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 12.6,
+   "end": 14.2,
+   "text": "(chuckles)",
+   "caption": "(chuckles)",
+   "words": [
+    {
+     "w": "ha",
+     "s": 12.917,
+     "e": 13.057
+    },
+    {
+     "w": "ha",
+     "s": 13.117,
+     "e": 13.257
+    },
+    {
+     "w": "ha",
+     "s": 13.317,
+     "e": 13.457
+    },
+    {
+     "w": "ha",
+     "s": 13.517,
+     "e": 13.657
+    },
+    {
+     "w": "ha",
+     "s": 13.683,
+     "e": 13.823
+    },
+    {
+     "w": "ha",
+     "s": 13.883,
+     "e": 14.023
+    },
+    {
+     "w": "ha",
+     "s": 14.083,
+     "e": 14.223
+    }
+   ],
+   "cap": {
+    "start": 12.6,
+    "duration": 1.733
+   },
+   "peak": {
+    "t": 14.133,
+    "db": -12.8
+   }
+  },
+  {
+   "i": 6,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 14.34,
+   "end": 18.06,
+   "text": "Okay, um, Brittany and I have noticed you've been acting a little...",
+   "caption": "Okay, um, Brittany and I have noticed you've been acting a little…",
+   "words": [
+    {
+     "w": "Okay,",
+     "s": 14.34,
+     "e": 14.34
+    },
+    {
+     "w": "um,",
+     "s": 14.34,
+     "e": 15.28
+    },
+    {
+     "w": "Brittany",
+     "s": 15.28,
+     "e": 15.68
+    },
+    {
+     "w": "and",
+     "s": 15.68,
+     "e": 15.84
+    },
+    {
+     "w": "I",
+     "s": 15.84,
+     "e": 15.88
+    },
+    {
+     "w": "have",
+     "s": 15.88,
+     "e": 16.08
+    },
+    {
+     "w": "noticed",
+     "s": 16.08,
+     "e": 16.49
+    },
+    {
+     "w": "you've",
+     "s": 16.49,
+     "e": 16.74
+    },
+    {
+     "w": "been",
+     "s": 16.74,
+     "e": 16.93
+    },
+    {
+     "w": "acting",
+     "s": 16.93,
+     "e": 17.24
+    },
+    {
+     "w": "a",
+     "s": 17.24,
+     "e": 17.29
+    },
+    {
+     "w": "little...",
+     "s": 17.29,
+     "e": 18.06
+    }
+   ],
+   "cap": {
+    "start": 14.333,
+    "duration": 3.733
+   },
+   "peak": {
+    "t": 15.767,
+    "db": -14.3
+   }
+  },
+  {
+   "i": 7,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 18.06,
+   "end": 18.56,
+   "text": "Yes?",
+   "caption": "Yes?",
+   "words": [
+    {
+     "w": "Yes?",
+     "s": 18.06,
+     "e": 18.56
+    }
+   ],
+   "cap": {
+    "start": 18.067,
+    "duration": 0.867
+   },
+   "peak": {
+    "t": 18.233,
+    "db": -22.5
+   }
+  },
+  {
+   "i": 8,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 18.92,
+   "end": 19.92,
+   "text": "...strange lately.",
+   "caption": "…strange lately.",
+   "words": [
+    {
+     "w": "...strange",
+     "s": 18.92,
+     "e": 19.41
+    },
+    {
+     "w": "lately.",
+     "s": 19.41,
+     "e": 19.92
+    }
+   ],
+   "cap": {
+    "start": 18.933,
+    "duration": 1.2
+   },
+   "peak": {
+    "t": 18.933,
+    "db": -16.1
+   }
+  },
+  {
+   "i": 9,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 20.12,
+   "end": 21.6,
+   "text": "Hmm, how so?",
+   "caption": "Hmm, how so?",
+   "words": [
+    {
+     "w": "Hmm,",
+     "s": 20.12,
+     "e": 20.55
+    },
+    {
+     "w": "how",
+     "s": 20.55,
+     "e": 20.93
+    },
+    {
+     "w": "so?",
+     "s": 20.93,
+     "e": 21.6
+    }
+   ],
+   "cap": {
+    "start": 20.133,
+    "duration": 1.833
+   },
+   "peak": {
+    "t": 21.3,
+    "db": -14.7
+   }
+  },
+  {
+   "i": 10,
+   "speaker": "SHOKO",
+   "style": "deadpan",
+   "start": 21.98,
+   "end": 23.24,
+   "text": "It's the laugh, mostly the laugh.",
+   "caption": "It's the laugh, mostly. The laugh.",
+   "words": [
+    {
+     "w": "It's",
+     "s": 21.98,
+     "e": 21.98
+    },
+    {
+     "w": "the",
+     "s": 21.98,
+     "e": 21.98
+    },
+    {
+     "w": "laugh,",
+     "s": 21.98,
+     "e": 22.31
+    },
+    {
+     "w": "mostly",
+     "s": 22.31,
+     "e": 22.62
+    },
+    {
+     "w": "the",
+     "s": 22.62,
+     "e": 22.77
+    },
+    {
+     "w": "laugh.",
+     "s": 22.77,
+     "e": 23.24
+    }
+   ],
+   "cap": {
+    "start": 21.967,
+    "duration": 1.433
+   },
+   "peak": {
+    "t": 22.267,
+    "db": -14.4
+   }
+  },
+  {
+   "i": 11,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 23.4,
+   "end": 24.66,
+   "text": "Yeah, and sometimes you say things weirdly.",
+   "caption": "Yeah, and sometimes you say things weirdly.",
+   "words": [
+    {
+     "w": "Yeah,",
+     "s": 23.4,
+     "e": 23.45
+    },
+    {
+     "w": "and",
+     "s": 23.45,
+     "e": 23.55
+    },
+    {
+     "w": "sometimes",
+     "s": 23.55,
+     "e": 23.86
+    },
+    {
+     "w": "you",
+     "s": 23.86,
+     "e": 23.96
+    },
+    {
+     "w": "say",
+     "s": 23.96,
+     "e": 24.06
+    },
+    {
+     "w": "things",
+     "s": 24.06,
+     "e": 24.27
+    },
+    {
+     "w": "weirdly.",
+     "s": 24.27,
+     "e": 24.66
+    }
+   ],
+   "cap": {
+    "start": 23.4,
+    "duration": 1.533
+   },
+   "peak": {
+    "t": 23.9,
+    "db": -19.8
+   }
+  },
+  {
+   "i": 12,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 24.92,
+   "end": 26.1,
+   "text": "simply preposterous",
+   "caption": "Simply preposterous.",
+   "words": [
+    {
+     "w": "simply",
+     "s": 24.92,
+     "e": 25.18
+    },
+    {
+     "w": "preposterous",
+     "s": 25.18,
+     "e": 26.1
+    }
+   ],
+   "cap": {
+    "start": 24.933,
+    "duration": 1.167
+   },
+   "peak": {
+    "t": 25.733,
+    "db": -14.6
+   }
+  },
+  {
+   "i": 13,
+   "speaker": "SHOKO",
+   "style": "deadpan",
+   "start": 26.1,
+   "end": 29.11,
+   "text": "yeah like that real people don't talk like that",
+   "caption": "Yeah, like that. Real people don't talk like that.",
+   "words": [
+    {
+     "w": "yeah",
+     "s": 26.1,
+     "e": 26.41
+    },
+    {
+     "w": "like",
+     "s": 26.41,
+     "e": 26.92
+    },
+    {
+     "w": "that",
+     "s": 26.92,
+     "e": 27.03
+    },
+    {
+     "w": "real",
+     "s": 27.03,
+     "e": 27.39
+    },
+    {
+     "w": "people",
+     "s": 27.39,
+     "e": 27.8
+    },
+    {
+     "w": "don't",
+     "s": 27.8,
+     "e": 28.18
+    },
+    {
+     "w": "talk",
+     "s": 28.18,
+     "e": 28.49
+    },
+    {
+     "w": "like",
+     "s": 28.49,
+     "e": 28.81
+    },
+    {
+     "w": "that",
+     "s": 28.81,
+     "e": 29.11
+    }
+   ],
+   "cap": {
+    "start": 26.1,
+    "duration": 3
+   },
+   "peak": {
+    "t": 26.7,
+    "db": -13.6
+   }
+  },
+  {
+   "i": 14,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 29.11,
+   "end": 32.24,
+   "text": "surely you suffer from delusion my friend",
+   "caption": "Surely you suffer from delusion, my friend.",
+   "words": [
+    {
+     "w": "surely",
+     "s": 29.11,
+     "e": 29.57
+    },
+    {
+     "w": "you",
+     "s": 29.57,
+     "e": 29.8
+    },
+    {
+     "w": "suffer",
+     "s": 29.8,
+     "e": 30.32
+    },
+    {
+     "w": "from",
+     "s": 30.32,
+     "e": 30.56
+    },
+    {
+     "w": "delusion",
+     "s": 30.56,
+     "e": 31.6
+    },
+    {
+     "w": "my",
+     "s": 31.6,
+     "e": 31.8
+    },
+    {
+     "w": "friend",
+     "s": 31.8,
+     "e": 32.24
+    }
+   ],
+   "cap": {
+    "start": 29.1,
+    "duration": 3.133
+   },
+   "peak": {
+    "t": 29.467,
+    "db": -15.1
+   }
+  },
+  {
+   "i": 15,
+   "speaker": "SHOKO",
+   "style": "normal",
+   "start": 32.24,
+   "end": 34.25,
+   "text": "when did you order wine devon",
+   "caption": "When did you order wine, Devon?",
+   "words": [
+    {
+     "w": "when",
+     "s": 32.24,
+     "e": 32.59
+    },
+    {
+     "w": "did",
+     "s": 32.59,
+     "e": 32.83
+    },
+    {
+     "w": "you",
+     "s": 32.83,
+     "e": 33.08
+    },
+    {
+     "w": "order",
+     "s": 33.08,
+     "e": 33.5
+    },
+    {
+     "w": "wine",
+     "s": 33.5,
+     "e": 33.84
+    },
+    {
+     "w": "devon",
+     "s": 33.84,
+     "e": 34.25
+    }
+   ],
+   "cap": {
+    "start": 32.233,
+    "duration": 2.033
+   },
+   "peak": {
+    "t": 34.033,
+    "db": -12.4
+   }
+  },
+  {
+   "i": 16,
+   "speaker": "SHOKO",
+   "style": "normal",
+   "start": 34.25,
+   "end": 37.86,
+   "text": "it's 9 a.m we're having breakfast and you're drinking red wine",
+   "caption": "It's 9 a.m. We're having breakfast and you're drinking red wine.",
+   "words": [
+    {
+     "w": "it's",
+     "s": 34.25,
+     "e": 34.6
+    },
+    {
+     "w": "9",
+     "s": 34.6,
+     "e": 34.86
+    },
+    {
+     "w": "a.m",
+     "s": 34.86,
+     "e": 35.26
+    },
+    {
+     "w": "we're",
+     "s": 35.26,
+     "e": 35.69
+    },
+    {
+     "w": "having",
+     "s": 35.69,
+     "e": 36.19
+    },
+    {
+     "w": "breakfast",
+     "s": 36.19,
+     "e": 37.04
+    },
+    {
+     "w": "and",
+     "s": 37.04,
+     "e": 37.12
+    },
+    {
+     "w": "you're",
+     "s": 37.12,
+     "e": 37.2
+    },
+    {
+     "w": "drinking",
+     "s": 37.2,
+     "e": 37.44
+    },
+    {
+     "w": "red",
+     "s": 37.44,
+     "e": 37.64
+    },
+    {
+     "w": "wine",
+     "s": 37.64,
+     "e": 37.86
+    }
+   ],
+   "cap": {
+    "start": 34.267,
+    "duration": 3.6
+   },
+   "peak": {
+    "t": 36.833,
+    "db": -13.5
+   }
+  },
+  {
+   "i": 17,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 37.86,
+   "end": 40.5,
+   "text": "you ordered an eggs benedict like 10 minutes ago oh",
+   "caption": "You ordered an eggs Benedict like 10 minutes ago.",
+   "words": [
+    {
+     "w": "you",
+     "s": 37.86,
+     "e": 38.04
+    },
+    {
+     "w": "ordered",
+     "s": 38.04,
+     "e": 38.47
+    },
+    {
+     "w": "an",
+     "s": 38.47,
+     "e": 38.59
+    },
+    {
+     "w": "eggs",
+     "s": 38.59,
+     "e": 38.82
+    },
+    {
+     "w": "benedict",
+     "s": 38.82,
+     "e": 39.3
+    },
+    {
+     "w": "like",
+     "s": 39.3,
+     "e": 39.65
+    },
+    {
+     "w": "10",
+     "s": 39.65,
+     "e": 39.9
+    },
+    {
+     "w": "minutes",
+     "s": 39.9,
+     "e": 40.37
+    },
+    {
+     "w": "ago",
+     "s": 40.37,
+     "e": 40.5
+    },
+    {
+     "w": "oh",
+     "s": 40.5,
+     "e": 40.62
+    }
+   ],
+   "cap": {
+    "start": 37.867,
+    "duration": 2.633
+   },
+   "peak": {
+    "t": 40.333,
+    "db": -12.9
+   }
+  },
+  {
+   "i": 18,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 40.5,
+   "end": 42,
+   "text": "ago oh never you mind mortal",
+   "caption": "Oh, never you mind, mortal.",
+   "words": [
+    {
+     "w": "ago",
+     "s": 40.37,
+     "e": 40.5
+    },
+    {
+     "w": "oh",
+     "s": 40.5,
+     "e": 40.62
+    },
+    {
+     "w": "never",
+     "s": 40.62,
+     "e": 40.97
+    },
+    {
+     "w": "you",
+     "s": 40.97,
+     "e": 41.1
+    },
+    {
+     "w": "mind",
+     "s": 41.1,
+     "e": 41.38
+    },
+    {
+     "w": "mortal",
+     "s": 41.38,
+     "e": 42
+    }
+   ],
+   "cap": {
+    "start": 40.5,
+    "duration": 1.5
+   },
+   "peak": {
+    "t": 40.867,
+    "db": -15.4
+   }
+  },
+  {
+   "i": 19,
+   "speaker": "GOJO",
+   "style": "shout",
+   "start": 42,
+   "end": 42.64,
+   "text": "mortal what",
+   "caption": "Mortal? What?",
+   "words": [
+    {
+     "w": "mortal",
+     "s": 42,
+     "e": 42.4
+    },
+    {
+     "w": "what",
+     "s": 42.4,
+     "e": 42.64
+    }
+   ],
+   "cap": {
+    "start": 42,
+    "duration": 0.633
+   },
+   "peak": {
+    "t": 42.267,
+    "db": -15.8
+   }
+  },
+  {
+   "i": 20,
+   "speaker": "SHOKO",
+   "style": "normal",
+   "start": 42.64,
+   "end": 46.2,
+   "text": "we're worried you're turning into some sort of evil king or wizard or vampire i'm",
+   "caption": "We're worried you're turning into some sort of evil king, or wizard, or vampire.",
+   "words": [
+    {
+     "w": "we're",
+     "s": 42.64,
+     "e": 42.92
+    },
+    {
+     "w": "worried",
+     "s": 42.92,
+     "e": 43.31
+    },
+    {
+     "w": "you're",
+     "s": 43.31,
+     "e": 43.69
+    },
+    {
+     "w": "turning",
+     "s": 43.69,
+     "e": 44.04
+    },
+    {
+     "w": "into",
+     "s": 44.04,
+     "e": 44.26
+    },
+    {
+     "w": "some",
+     "s": 44.26,
+     "e": 44.48
+    },
+    {
+     "w": "sort",
+     "s": 44.48,
+     "e": 44.7
+    },
+    {
+     "w": "of",
+     "s": 44.7,
+     "e": 44.85
+    },
+    {
+     "w": "evil",
+     "s": 44.85,
+     "e": 45.09
+    },
+    {
+     "w": "king",
+     "s": 45.09,
+     "e": 45.31
+    },
+    {
+     "w": "or",
+     "s": 45.31,
+     "e": 45.36
+    },
+    {
+     "w": "wizard",
+     "s": 45.36,
+     "e": 45.7
+    },
+    {
+     "w": "or",
+     "s": 45.7,
+     "e": 45.81
+    },
+    {
+     "w": "vampire",
+     "s": 45.81,
+     "e": 46.2
+    },
+    {
+     "w": "i'm",
+     "s": 46.2,
+     "e": 46.36
+    }
+   ],
+   "cap": {
+    "start": 42.633,
+    "duration": 3.567
+   },
+   "peak": {
+    "t": 42.867,
+    "db": -11.2
+   }
+  },
+  {
+   "i": 21,
+   "speaker": "SHOKO",
+   "style": "deadpan",
+   "start": 46.2,
+   "end": 49.87,
+   "text": "i'm not really sure what genre you're going for i",
+   "caption": "I'm not really sure what genre you're going for.",
+   "words": [
+    {
+     "w": "i'm",
+     "s": 46.2,
+     "e": 46.36
+    },
+    {
+     "w": "not",
+     "s": 46.36,
+     "e": 46.64
+    },
+    {
+     "w": "really",
+     "s": 46.64,
+     "e": 47.04
+    },
+    {
+     "w": "sure",
+     "s": 47.04,
+     "e": 47.2
+    },
+    {
+     "w": "what",
+     "s": 47.4,
+     "e": 47.66
+    },
+    {
+     "w": "genre",
+     "s": 47.66,
+     "e": 48.25
+    },
+    {
+     "w": "you're",
+     "s": 48.25,
+     "e": 48.91
+    },
+    {
+     "w": "going",
+     "s": 48.91,
+     "e": 49.48
+    },
+    {
+     "w": "for",
+     "s": 49.48,
+     "e": 49.87
+    },
+    {
+     "w": "i",
+     "s": 49.87,
+     "e": 49.93
+    }
+   ],
+   "cap": {
+    "start": 46.2,
+    "duration": 3.667
+   },
+   "peak": {
+    "t": 46.267,
+    "db": -18
+   }
+  },
+  {
+   "i": 22,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 49.87,
+   "end": 51.87,
+   "text": "i get tired of this one",
+   "caption": "I get tired of this one.",
+   "words": [
+    {
+     "w": "i",
+     "s": 49.87,
+     "e": 49.93
+    },
+    {
+     "w": "get",
+     "s": 49.93,
+     "e": 50.27
+    },
+    {
+     "w": "tired",
+     "s": 50.27,
+     "e": 50.84
+    },
+    {
+     "w": "of",
+     "s": 50.84,
+     "e": 51.07
+    },
+    {
+     "w": "this",
+     "s": 51.07,
+     "e": 51.53
+    },
+    {
+     "w": "one",
+     "s": 51.53,
+     "e": 51.87
+    }
+   ],
+   "cap": {
+    "start": 49.867,
+    "duration": 2
+   },
+   "peak": {
+    "t": 51.9,
+    "db": -9.3
+   }
+  },
+  {
+   "i": 23,
+   "speaker": "GETO",
+   "style": "shout",
+   "start": 51.87,
+   "end": 56.62,
+   "text": "god seize this proletarian and have him I've been hanged in the town",
+   "caption": "Guard! Seize this proletarian and have him hanged in the town square!",
+   "words": [
+    {
+     "w": "god",
+     "s": 51.87,
+     "e": 52.21
+    },
+    {
+     "w": "seize",
+     "s": 52.21,
+     "e": 52.78
+    },
+    {
+     "w": "this",
+     "s": 52.78,
+     "e": 53.24
+    },
+    {
+     "w": "proletarian",
+     "s": 53.24,
+     "e": 54.56
+    },
+    {
+     "w": "and",
+     "s": 54.56,
+     "e": 54.64
+    },
+    {
+     "w": "have",
+     "s": 54.64,
+     "e": 54.8
+    },
+    {
+     "w": "him",
+     "s": 54.8,
+     "e": 55.04
+    },
+    {
+     "w": "I've",
+     "s": 55.05,
+     "e": 55.26
+    },
+    {
+     "w": "been",
+     "s": 55.26,
+     "e": 55.47
+    },
+    {
+     "w": "hanged",
+     "s": 55.47,
+     "e": 55.84
+    },
+    {
+     "w": "in",
+     "s": 55.84,
+     "e": 56.01
+    },
+    {
+     "w": "the",
+     "s": 56.01,
+     "e": 56.27
+    },
+    {
+     "w": "town",
+     "s": 56.27,
+     "e": 56.62
+    }
+   ],
+   "cap": {
+    "start": 51.867,
+    "duration": 5.367
+   },
+   "peak": {
+    "t": 51.9,
+    "db": -9.3
+   }
+  },
+  {
+   "i": 24,
+   "speaker": "GETO",
+   "style": "shout",
+   "start": 57.44,
+   "end": 57.76,
+   "text": "Guard, what",
+   "caption": "Guard!",
+   "words": [
+    {
+     "w": "Guard,",
+     "s": 57.48,
+     "e": 57.76
+    },
+    {
+     "w": "what",
+     "s": 57.76,
+     "e": 57.91
+    }
+   ],
+   "cap": {
+    "start": 57.433,
+    "duration": 0.333
+   },
+   "peak": {
+    "t": 57.633,
+    "db": -15.4
+   }
+  },
+  {
+   "i": 25,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 57.76,
+   "end": 59.5,
+   "text": "what the hell are you talking about?",
+   "caption": "What the hell are you talking about?",
+   "words": [
+    {
+     "w": "what",
+     "s": 57.76,
+     "e": 57.91
+    },
+    {
+     "w": "the",
+     "s": 57.91,
+     "e": 58.04
+    },
+    {
+     "w": "hell",
+     "s": 58.04,
+     "e": 58.2
+    },
+    {
+     "w": "are",
+     "s": 58.2,
+     "e": 58.32
+    },
+    {
+     "w": "you",
+     "s": 58.32,
+     "e": 58.44
+    },
+    {
+     "w": "talking",
+     "s": 58.44,
+     "e": 58.76
+    },
+    {
+     "w": "about?",
+     "s": 58.76,
+     "e": 59.5
+    }
+   ],
+   "cap": {
+    "start": 57.767,
+    "duration": 2.333
+   },
+   "peak": {
+    "t": 58.8,
+    "db": -8.9
+   }
+  },
+  {
+   "i": 26,
+   "speaker": "WAITRESS",
+   "style": "normal",
+   "start": 64.5,
+   "end": 65.78,
+   "text": "Here's your ex-Benedict, hon.",
+   "caption": "Here's your eggs Benedict, hon.",
+   "words": [
+    {
+     "w": "Here's",
+     "s": 64.5,
+     "e": 64.5
+    },
+    {
+     "w": "your",
+     "s": 64.5,
+     "e": 64.5
+    },
+    {
+     "w": "ex-Benedict,",
+     "s": 64.5,
+     "e": 64.5
+    },
+    {
+     "w": "hon.",
+     "s": 64.5,
+     "e": 65.78
+    }
+   ],
+   "cap": {
+    "start": 64.5,
+    "duration": 1.4
+   },
+   "peak": {
+    "t": 64.633,
+    "db": -18.2
+   }
+  },
+  {
+   "i": 27,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 65.89,
+   "end": 67.84,
+   "text": "Hmm, exquisite.",
+   "caption": "Hmm… exquisite.",
+   "words": [
+    {
+     "w": "Hmm,",
+     "s": 65.89,
+     "e": 66.45
+    },
+    {
+     "w": "exquisite.",
+     "s": 66.45,
+     "e": 67.84
+    }
+   ],
+   "cap": {
+    "start": 65.9,
+    "duration": 2.533
+   },
+   "peak": {
+    "t": 66.933,
+    "db": -16.5
+   }
+  },
+  {
+   "i": 28,
+   "speaker": "SHOKO",
+   "style": "deadpan",
+   "start": 70.68,
+   "end": 71.52,
+   "text": "Okay.",
+   "caption": "Okay.",
+   "words": [
+    {
+     "w": "Okay.",
+     "s": 70.68,
+     "e": 71.52
+    }
+   ],
+   "cap": {
+    "start": 70.667,
+    "duration": 0.967
+   },
+   "peak": {
+    "t": 71.267,
+    "db": -9.9
+   }
+  },
+  {
+   "i": 29,
+   "speaker": "TAG",
+   "style": "normal",
+   "start": 71.62,
+   "end": 72.82,
+   "text": "Glopsicle.",
+   "caption": "(Glopsicle!)",
+   "words": [
+    {
+     "w": "Glopsicle.",
+     "s": 71.62,
+     "e": 72.82
+    }
+   ],
+   "cap": {
+    "start": 71.633,
+    "duration": 1.233
+   },
+   "peak": {
+    "t": 72.767,
+    "db": -16.7
+   }
+  },
+  {
+   "i": 30,
+   "speaker": "GETO",
+   "style": "normal",
+   "start": 72.85,
+   "end": 75.4,
+   "text": "(the laugh, years later)",
+   "caption": "(the laugh, years later)",
+   "words": [
+    {
+     "w": "ha",
+     "s": 72.917,
+     "e": 73.057
+    },
+    {
+     "w": "ha",
+     "s": 73.117,
+     "e": 73.257
+    },
+    {
+     "w": "ha",
+     "s": 73.35,
+     "e": 73.49
+    },
+    {
+     "w": "ha",
+     "s": 73.583,
+     "e": 73.723
+    },
+    {
+     "w": "ha",
+     "s": 73.817,
+     "e": 73.957
+    },
+    {
+     "w": "ha",
+     "s": 74.05,
+     "e": 74.19
+    },
+    {
+     "w": "ha",
+     "s": 74.317,
+     "e": 74.457
+    },
+    {
+     "w": "ha",
+     "s": 74.617,
+     "e": 74.757
+    },
+    {
+     "w": "ha",
+     "s": 74.817,
+     "e": 74.957
+    }
+   ],
+   "cap": {
+    "start": 72.867,
+    "duration": 3.733
+   },
+   "peak": {
+    "t": 73.633,
+    "db": -12.7
+   }
+  }
+ ],
+ "pauses": [
+  {
+   "after": 3,
+   "start": 9.96,
+   "end": 10.38,
+   "len": 0.42
+  },
+  {
+   "after": 7,
+   "start": 18.56,
+   "end": 18.92,
+   "len": 0.36
+  },
+  {
+   "after": 9,
+   "start": 21.6,
+   "end": 21.98,
+   "len": 0.38
+  },
+  {
+   "after": 23,
+   "start": 56.62,
+   "end": 57.44,
+   "len": 0.82
+  },
+  {
+   "after": 25,
+   "start": 59.5,
+   "end": 64.5,
+   "len": 5
+  },
+  {
+   "after": 27,
+   "start": 67.84,
+   "end": 70.68,
+   "len": 2.84
+  }
+ ],
+ "loudEvents": [
+  {
+   "start": 3.3,
+   "end": 3.867,
+   "peak": 3.533,
+   "peakDb": -12.1
+  },
+  {
+   "start": 4.1,
+   "end": 5.033,
+   "peak": 5.033,
+   "peakDb": -13
+  }
+ ]
+}

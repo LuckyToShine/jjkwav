@@ -1,0 +1,209 @@
+/* ==========================================================================
+   jjkwav: shared Material 3 Expressive frame tokens for every skit
+   Loaded once by ./index.html (after ./assets/m3/theme/m3-theme.css).
+   Owns the UI chrome only: obsidian frame, wavy-top stage, header chips,
+   speaker-coloured captions, wavy progress. Story art never uses these colours.
+   ========================================================================== */
+
+/* Google Sans Flex, vendored (OFL). Variable wght 1-1000, wdth 25-151, ROND axis. */
+@font-face {
+  font-family: "Google Sans Flex";
+  font-style: normal;
+  font-display: block;
+  font-weight: 1 1000;
+  font-stretch: 25% 151%;
+  src: url("../assets/fonts/google-sans-flex-latin-full-normal.woff2") format("woff2-variations");
+}
+
+:root {
+  /* M3 seed #6750A4, dark scheme roles used by the frame */
+  --m3-seed: #6750a4;
+  --m3-obsidian: #141218;
+  --m3-surface: #211f26;
+  --m3-surface-high: #2b2930;
+  --m3-on-surface: #e6e0e9;
+  --m3-on-surface-variant: #cac4d0;
+  --m3-primary: #d0bcff;
+  --m3-on-primary: #381e72;
+  --m3-primary-container: #4f378b;
+  --m3-on-primary-container: #eaddff;
+  --m3-outline: #938f99;
+
+  /* Frame geometry (1080 x 1920 canvas) */
+  --stage-x: 40px;
+  --stage-y: 216px;
+  --stage-w: 1000px;
+  --stage-h: 1250px;
+  --cap-y: 1500px;
+  --cap-h: 228px;
+
+  --font-ui: "Google Sans Flex", "Roboto", sans-serif;
+  --font-sfx: "Archivo Black", "League Gothic", sans-serif;
+  --font-sfx-jp: "Noto Sans JP", sans-serif;
+}
+
+/* ---- Scene root: every skit styles its own #root with these classes ---- */
+.jjk-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--m3-obsidian);
+  font-family: var(--font-ui);
+  color: var(--m3-on-surface);
+}
+
+/* ---- Header: M3 assist chips + title (y 64..180) ---- */
+.jjk-head {
+  position: absolute;
+  left: 108px;
+  right: 108px;
+  top: 64px;
+  height: 128px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+.jjk-chips {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.jjk-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font: 700 22px/1 var(--font-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--m3-primary-container);
+  color: var(--m3-on-primary-container);
+}
+.jjk-chip.outline {
+  background: transparent;
+  color: var(--m3-on-surface-variant);
+  box-shadow: inset 0 0 0 2px var(--m3-outline);
+}
+.jjk-title {
+  font: 750 40px/1.1 var(--font-ui);
+  font-stretch: 108%;
+  font-variation-settings: "ROND" 100;
+  color: var(--m3-on-surface);
+  white-space: nowrap;
+}
+.jjk-title b {
+  color: var(--m3-primary);
+  font-weight: 800;
+}
+
+/* ---- Stage: 1000 x 1250 (4:5) with the M3 Expressive wavy/scalloped top ---- */
+.jjk-stage-rim {
+  position: absolute;
+  left: calc(var(--stage-x) - 10px);
+  top: calc(var(--stage-y) - 10px);
+  width: calc(var(--stage-w) + 20px);
+  height: calc(var(--stage-h) + 20px);
+  overflow: visible;
+}
+.jjk-stage {
+  position: absolute;
+  left: var(--stage-x);
+  top: var(--stage-y);
+  width: var(--stage-w);
+  height: var(--stage-h);
+  overflow: hidden;
+  background: var(--m3-surface);
+  /* 12 waves across the top edge; same geometry as the M3 wavy progress indicator */
+  clip-path: path("M0 26 C20.83 -2 20.83 -2 41.67 26 C62.50 54 62.50 54 83.33 26 C104.17 -2 104.17 -2 125.00 26 C145.83 54 145.83 54 166.67 26 C187.50 -2 187.50 -2 208.33 26 C229.17 54 229.17 54 250.00 26 C270.83 -2 270.83 -2 291.67 26 C312.50 54 312.50 54 333.33 26 C354.17 -2 354.17 -2 375.00 26 C395.83 54 395.83 54 416.67 26 C437.50 -2 437.50 -2 458.33 26 C479.17 54 479.17 54 500.00 26 C520.83 -2 520.83 -2 541.67 26 C562.50 54 562.50 54 583.33 26 C604.17 -2 604.17 -2 625.00 26 C645.83 54 645.83 54 666.67 26 C687.50 -2 687.50 -2 708.33 26 C729.17 54 729.17 54 750.00 26 C770.83 -2 770.83 -2 791.67 26 C812.50 54 812.50 54 833.33 26 C854.17 -2 854.17 -2 875.00 26 C895.83 54 895.83 54 916.67 26 C937.50 -2 937.50 -2 958.33 26 C979.17 54 979.17 54 1000.00 26 L1000 1206 Q1000 1250 956 1250 L44 1250 Q0 1250 0 1206 Z");
+}
+/* A shot fills the stage; its <svg viewBox="0 0 1000 1250"> holds one camera angle. */
+.jjk-shot {
+  position: absolute;
+  inset: 0;
+}
+.jjk-shot > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ---- Captions (y 1500..1728, inside title-safe) ---- */
+.jjk-cap {
+  position: absolute;
+  left: 108px;
+  width: 864px;
+  top: var(--cap-y);
+  height: var(--cap-h);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  text-align: center;
+  /* each caption sets --fill (speaker light fill) and --ink (speaker dark ink) */
+  --fill: var(--m3-on-surface);
+  --ink: var(--m3-obsidian);
+}
+.jjk-cap .who {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--ink);
+  font: 800 22px/1 var(--font-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.jjk-cap .line {
+  color: var(--fill);
+  font: 760 54px/1.14 var(--font-ui);
+  font-variation-settings: "ROND" 100;
+  text-wrap: balance;
+  max-width: 864px;
+}
+.jjk-cap.shout .line {
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 60px;
+  letter-spacing: 0.01em;
+}
+.jjk-cap.deadpan .line {
+  text-transform: lowercase;
+  font-weight: 560;
+}
+.jjk-cap .paren {
+  color: var(--m3-on-surface-variant);
+  font-weight: 500;
+  font-size: 0.8em;
+}
+
+/* ---- Wavy progress (y ~1790) ---- */
+.jjk-prog {
+  position: absolute;
+  left: 108px;
+  top: 1772px;
+  width: 864px;
+  height: 40px;
+  overflow: visible;
+}
+
+/* ---- Manga SFX lettering (inside shot SVGs) ---- */
+.jjk-sfx {
+  font-family: var(--font-sfx);
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+}
+.jjk-sfx-jp {
+  font-family: var(--font-sfx-jp);
+  font-weight: 900;
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+}

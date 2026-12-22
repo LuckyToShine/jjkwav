@@ -1,0 +1,10 @@
+# Third-party TikTok audio: never pushed. Import locally with ./scripts/import-rwav.sh
+assets/audio/*.wav
+assets/audio/*.mp3
+work/
+.worktrees/
+node_modules/
+__pycache__/
+renders/
+.hyperframes/
+*.mp4

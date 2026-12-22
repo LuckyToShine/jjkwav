@@ -1,0 +1,11 @@
+{
+  "name": "jjkwav",
+  "private": true,
+  "type": "module",
+  "description": "Four JJK manga-ink comedy skits as HyperFrames compositions, framed by Material 3 Expressive.",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.25 preview",
+    "check": "npx --yes hyperframes@0.10.25 check",
+    "render": "npx --yes hyperframes@0.10.25 render"
+  }
+}

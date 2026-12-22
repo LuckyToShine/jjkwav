@@ -1,0 +1,1756 @@
+{
+ "skit": "skit-04",
+ "title": "No, after you! (I insist)",
+ "subtitle": "Kusakabe at the stairs",
+ "audio": {
+  "source": "4.wav",
+  "play": "assets/audio/4-norm.wav",
+  "duration": 65.38449,
+  "sampleRate": 44100,
+  "channels": 2,
+  "loudnorm": "I=-16:TP=-1.5:LRA=11"
+ },
+ "whisper": {
+  "engine": "whisper-cli (whisper.cpp)",
+  "model": "ggml-large-v3-turbo-q5_0",
+  "language": "en",
+  "segments": 31,
+  "words": 147
+ },
+ "fps": 30,
+ "cast": {
+  "KUSAKABE": {
+   "name": "Kusakabe",
+   "fill": "#F5DCA8",
+   "ink": "#5C3B12"
+  },
+  "PANDA": {
+   "name": "Panda",
+   "fill": "#D6F5E3",
+   "ink": "#18422C"
+  },
+  "JOGO": {
+   "name": "Jogo",
+   "fill": "#FFB085",
+   "ink": "#6E1F0E"
+  },
+  "CROWD": {
+   "name": "Cursed crowd",
+   "fill": "#FFB5C2",
+   "ink": "#6E1428"
+  },
+  "TAG": {
+   "name": "Glopsicle",
+   "fill": "#D0BCFF",
+   "ink": "#381E72"
+  }
+ },
+ "counts": {
+  "lines": 32,
+  "words": 148,
+  "pauses": 15,
+  "loudEvents": 1,
+  "shots": 24,
+  "angles": "ABCDEF"
+ },
+ "shots": [
+  {
+   "id": "s4-shot-01",
+   "angle": "B",
+   "start": 0,
+   "duration": 3.3,
+   "lines": [
+    0,
+    1
+   ],
+   "desc": "Side-profile wide: Shibuya Station basement stairwell door; Kusakabe bows deep holding it open; Panda strolls through; jagged manga screams erupt from the dark stairs below"
+  },
+  {
+   "id": "s4-shot-02",
+   "angle": "D",
+   "start": 3.3,
+   "duration": 0.533,
+   "lines": [
+    2
+   ],
+   "desc": "OTS past Kusakabe's shoulder: a cursed-crowd silhouette squeezes past"
+  },
+  {
+   "id": "s4-shot-03",
+   "angle": "D",
+   "start": 3.833,
+   "duration": 0.733,
+   "lines": [
+    3
+   ],
+   "desc": "Reverse OTS past Jogo's volcano head: Jogo tips his head politely, 'Thanks, boss'"
+  },
+  {
+   "id": "s4-shot-04",
+   "angle": "C",
+   "start": 4.567,
+   "duration": 1.2,
+   "lines": [
+    4
+   ],
+   "desc": "Two-shot through the doorframe (bottom third): Kusakabe, customer-service smile, sweat"
+  },
+  {
+   "id": "s4-shot-05",
+   "angle": "D",
+   "start": 5.767,
+   "duration": 0.8,
+   "lines": [
+    5
+   ],
+   "desc": "OTS: Panda AGAIN (loop gag), screams below louder"
+  },
+  {
+   "id": "s4-shot-06",
+   "angle": "C",
+   "start": 6.567,
+   "duration": 1.9,
+   "lines": [
+    6
+   ],
+   "desc": "Two-shot through the doorframe: the stream keeps coming; red-ink shockwaves rising"
+  },
+  {
+   "id": "s4-shot-07",
+   "angle": "D",
+   "start": 8.467,
+   "duration": 0.933,
+   "lines": [
+    7
+   ],
+   "desc": "OTS: another crowd silhouette; shockwaves now flood the stairwell"
+  },
+  {
+   "id": "s4-shot-08",
+   "angle": "F",
+   "start": 9.4,
+   "duration": 2.5,
+   "lines": [
+    8
+   ],
+   "desc": "Tight solo: Kusakabe, dead dot eyes, 'uh-huh'"
+  },
+  {
+   "id": "s4-shot-09",
+   "angle": "A",
+   "start": 11.9,
+   "duration": 1.8,
+   "lines": [
+    9
+   ],
+   "desc": "Bird's-eye down the stairwell: Kusakabe finally steps in; the passage is jammed"
+  },
+  {
+   "id": "s4-shot-10",
+   "angle": "E",
+   "start": 13.7,
+   "duration": 3.067,
+   "lines": [
+    10
+   ],
+   "desc": "Dutch low angle: Kusakabe furious, veins, gritted polite smile: Panda is wedged in a ticket gate"
+  },
+  {
+   "id": "s4-shot-11",
+   "angle": "F",
+   "start": 16.767,
+   "duration": 4.8,
+   "lines": [
+    11
+   ],
+   "desc": "Tight solo: Panda wedged, sheepish sweat; Kusakabe's hands haul him out"
+  },
+  {
+   "id": "s4-shot-12",
+   "angle": "C",
+   "start": 21.567,
+   "duration": 2.767,
+   "lines": [
+    12,
+    13
+   ],
+   "desc": "Two-shot: freed Panda walks off without looking back"
+  },
+  {
+   "id": "s4-shot-13",
+   "angle": "B",
+   "start": 24.333,
+   "duration": 1.5,
+   "lines": [
+    14
+   ],
+   "desc": "Side-profile wide: platform bench; Jogo sprawled across the whole row"
+  },
+  {
+   "id": "s4-shot-14",
+   "angle": "D",
+   "start": 25.833,
+   "duration": 3.167,
+   "lines": [
+    15,
+    16
+   ],
+   "desc": "OTS past Jogo's smoking crater head: Kusakabe, 'Did you pay for the whole row?'"
+  },
+  {
+   "id": "s4-shot-15",
+   "angle": "E",
+   "start": 29,
+   "duration": 5.6,
+   "lines": [
+    17,
+    18,
+    19
+   ],
+   "desc": "Low-angle looming: Jogo rises, ringed cyclops eye, jagged grin, ゴゴゴ"
+  },
+  {
+   "id": "s4-shot-16",
+   "angle": "F",
+   "start": 34.6,
+   "duration": 1.767,
+   "lines": [
+    20
+   ],
+   "desc": "Impact insert: fiery punch, BAM, radial focus lines"
+  },
+  {
+   "id": "s4-shot-17",
+   "angle": "B",
+   "start": 36.367,
+   "duration": 4.233,
+   "lines": [
+    21
+   ],
+   "desc": "Side-profile wide: Kusakabe flies up the stairs; Jogo waves 'bye-da-bye'"
+  },
+  {
+   "id": "s4-shot-18",
+   "angle": "C",
+   "start": 40.6,
+   "duration": 4.767,
+   "lines": [
+    22
+   ],
+   "desc": "Two-shot through the ticket window: singed Kusakabe shows his ticket to Panda in a station cap"
+  },
+  {
+   "id": "s4-shot-19",
+   "angle": "D",
+   "start": 45.367,
+   "duration": 3.4,
+   "lines": [
+    23
+   ],
+   "desc": "OTS past Kusakabe: Panda, 'ended four hours ago'"
+  },
+  {
+   "id": "s4-shot-20",
+   "angle": "F",
+   "start": 48.767,
+   "duration": 3.5,
+   "lines": [
+    24,
+    25
+   ],
+   "desc": "Tight solo: Kusakabe, one tear"
+  },
+  {
+   "id": "s4-shot-21",
+   "angle": "E",
+   "start": 52.267,
+   "duration": 7.667,
+   "lines": [
+    26,
+    27
+   ],
+   "desc": "Dutch: Panda looms with an M3 policy card: ZERO TOLERANCE, WHINING AND/OR POUTING"
+  },
+  {
+   "id": "s4-shot-22",
+   "angle": "B",
+   "start": 59.933,
+   "duration": 2.033,
+   "lines": [
+    28,
+    29
+   ],
+   "desc": "Side-profile wide: Jogo strolls up out of the inferno, laughing; Kusakabe reflexively holds the door"
+  },
+  {
+   "id": "s4-shot-23",
+   "angle": "F",
+   "start": 61.967,
+   "duration": 1.8,
+   "lines": [
+    30
+   ],
+   "desc": "Tight solo: Jogo, 'Shh!', walks out"
+  },
+  {
+   "id": "s4-shot-24",
+   "angle": "F",
+   "start": 63.767,
+   "duration": 1.618,
+   "lines": [
+    31
+   ],
+   "desc": "Final freeze, overhead door insert: Kusakabe tapes an M3 sign on the closed door: ALREADY SEARCHED"
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 0.08,
+   "end": 2.22,
+   "text": "Oh, sorry. Here, after you.",
+   "caption": "Oh, sorry. Here, after you.",
+   "words": [
+    {
+     "w": "Oh,",
+     "s": 0.08,
+     "e": 0.61
+    },
+    {
+     "w": "sorry.",
+     "s": 0.61,
+     "e": 1.36
+    },
+    {
+     "w": "Here,",
+     "s": 1.36,
+     "e": 1.66
+    },
+    {
+     "w": "after",
+     "s": 1.66,
+     "e": 1.91
+    },
+    {
+     "w": "you.",
+     "s": 1.91,
+     "e": 2.22
+    }
+   ],
+   "cap": {
+    "start": 0.067,
+    "duration": 2.167
+   },
+   "peak": {
+    "t": 0.633,
+    "db": -11.6
+   }
+  },
+  {
+   "i": 1,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 2.22,
+   "end": 2.86,
+   "text": "Hey, thanks.",
+   "caption": "Hey, thanks.",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 2.22,
+     "e": 2.44
+    },
+    {
+     "w": "thanks.",
+     "s": 2.44,
+     "e": 2.86
+    }
+   ],
+   "cap": {
+    "start": 2.233,
+    "duration": 1.133
+   },
+   "peak": {
+    "t": 2.367,
+    "db": -16.7
+   }
+  },
+  {
+   "i": 2,
+   "speaker": "CROWD",
+   "style": "normal",
+   "start": 3.38,
+   "end": 3.88,
+   "text": "Thank you.",
+   "caption": "Thank you.",
+   "words": [
+    {
+     "w": "Thank",
+     "s": 3.38,
+     "e": 3.46
+    },
+    {
+     "w": "you.",
+     "s": 3.46,
+     "e": 3.88
+    }
+   ],
+   "cap": {
+    "start": 3.367,
+    "duration": 0.533
+   },
+   "peak": {
+    "t": 3.9,
+    "db": -15.4
+   }
+  },
+  {
+   "i": 3,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 3.9,
+   "end": 4.44,
+   "text": "Thanks, boss.",
+   "caption": "Thanks, boss.",
+   "words": [
+    {
+     "w": "Thanks,",
+     "s": 3.9,
+     "e": 4.17
+    },
+    {
+     "w": "boss.",
+     "s": 4.17,
+     "e": 4.44
+    }
+   ],
+   "cap": {
+    "start": 3.9,
+    "duration": 0.733
+   },
+   "peak": {
+    "t": 4.2,
+    "db": -14.3
+   }
+  },
+  {
+   "i": 4,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 4.62,
+   "end": 5.72,
+   "text": "Yeah, no problem. After you.",
+   "caption": "Yeah, no problem. After you.",
+   "words": [
+    {
+     "w": "Yeah,",
+     "s": 4.62,
+     "e": 4.7
+    },
+    {
+     "w": "no",
+     "s": 4.7,
+     "e": 4.77
+    },
+    {
+     "w": "problem.",
+     "s": 4.77,
+     "e": 5.23
+    },
+    {
+     "w": "After",
+     "s": 5.23,
+     "e": 5.45
+    },
+    {
+     "w": "you.",
+     "s": 5.45,
+     "e": 5.72
+    }
+   ],
+   "cap": {
+    "start": 4.633,
+    "duration": 1.2
+   },
+   "peak": {
+    "t": 5,
+    "db": -11.5
+   }
+  },
+  {
+   "i": 5,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 5.84,
+   "end": 6.5,
+   "text": "Hey, thanks, man.",
+   "caption": "Hey, thanks, man.",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 5.84,
+     "e": 5.92
+    },
+    {
+     "w": "thanks,",
+     "s": 5.92,
+     "e": 6.24
+    },
+    {
+     "w": "man.",
+     "s": 6.24,
+     "e": 6.5
+    }
+   ],
+   "cap": {
+    "start": 5.833,
+    "duration": 0.8
+   },
+   "peak": {
+    "t": 6.433,
+    "db": -12.9
+   }
+  },
+  {
+   "i": 6,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 6.62,
+   "end": 7.74,
+   "text": "No problem. After you.",
+   "caption": "No problem. After you.",
+   "words": [
+    {
+     "w": "No",
+     "s": 6.62,
+     "e": 6.7
+    },
+    {
+     "w": "problem.",
+     "s": 6.7,
+     "e": 7.14
+    },
+    {
+     "w": "After",
+     "s": 7.14,
+     "e": 7.45
+    },
+    {
+     "w": "you.",
+     "s": 7.45,
+     "e": 7.74
+    }
+   ],
+   "cap": {
+    "start": 6.633,
+    "duration": 1.7
+   },
+   "peak": {
+    "t": 6.833,
+    "db": -12.1
+   }
+  },
+  {
+   "i": 7,
+   "speaker": "CROWD",
+   "style": "normal",
+   "start": 8.54,
+   "end": 9.34,
+   "text": "Thanks so much.",
+   "caption": "Thanks so much.",
+   "words": [
+    {
+     "w": "Thanks",
+     "s": 8.54,
+     "e": 8.58
+    },
+    {
+     "w": "so",
+     "s": 8.58,
+     "e": 8.62
+    },
+    {
+     "w": "much.",
+     "s": 8.62,
+     "e": 9.34
+    }
+   ],
+   "cap": {
+    "start": 8.533,
+    "duration": 0.933
+   },
+   "peak": {
+    "t": 9.133,
+    "db": -13.6
+   }
+  },
+  {
+   "i": 8,
+   "speaker": "KUSAKABE",
+   "style": "deadpan",
+   "start": 9.48,
+   "end": 10.28,
+   "text": "Yeah, yeah, yeah, uh-huh.",
+   "caption": "Yeah, yeah, yeah, uh-huh.",
+   "words": [
+    {
+     "w": "Yeah,",
+     "s": 9.48,
+     "e": 9.56
+    },
+    {
+     "w": "yeah,",
+     "s": 9.56,
+     "e": 9.71
+    },
+    {
+     "w": "yeah,",
+     "s": 9.71,
+     "e": 9.91
+    },
+    {
+     "w": "uh-huh.",
+     "s": 9.91,
+     "e": 10.28
+    }
+   ],
+   "cap": {
+    "start": 9.467,
+    "duration": 1.4
+   },
+   "peak": {
+    "t": 10.2,
+    "db": -16.2
+   }
+  },
+  {
+   "i": 9,
+   "speaker": "KUSAKABE",
+   "style": "deadpan",
+   "start": 11.96,
+   "end": 12.68,
+   "text": "Oh, man.",
+   "caption": "Oh, man.",
+   "words": [
+    {
+     "w": "Oh,",
+     "s": 11.96,
+     "e": 11.96
+    },
+    {
+     "w": "man.",
+     "s": 11.96,
+     "e": 12.68
+    }
+   ],
+   "cap": {
+    "start": 11.967,
+    "duration": 1.3
+   },
+   "peak": {
+    "t": 12.233,
+    "db": -14.8
+   }
+  },
+  {
+   "i": 10,
+   "speaker": "KUSAKABE",
+   "style": "shout",
+   "start": 13.78,
+   "end": 16.36,
+   "text": "Oh, come on! How did you even get in there?",
+   "caption": "Oh, come on! How did you even get in there?",
+   "words": [
+    {
+     "w": "Oh,",
+     "s": 13.78,
+     "e": 13.86
+    },
+    {
+     "w": "come",
+     "s": 13.86,
+     "e": 14.2
+    },
+    {
+     "w": "on!",
+     "s": 14.2,
+     "e": 15.18
+    },
+    {
+     "w": "How",
+     "s": 15.18,
+     "e": 15.41
+    },
+    {
+     "w": "did",
+     "s": 15.41,
+     "e": 15.44
+    },
+    {
+     "w": "you",
+     "s": 15.44,
+     "e": 15.66
+    },
+    {
+     "w": "even",
+     "s": 15.66,
+     "e": 15.81
+    },
+    {
+     "w": "get",
+     "s": 15.81,
+     "e": 15.88
+    },
+    {
+     "w": "in",
+     "s": 15.88,
+     "e": 15.97
+    },
+    {
+     "w": "there?",
+     "s": 15.97,
+     "e": 16.36
+    }
+   ],
+   "cap": {
+    "start": 13.767,
+    "duration": 3.067
+   },
+   "peak": {
+    "t": 14.667,
+    "db": -9.5
+   }
+  },
+  {
+   "i": 11,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 16.84,
+   "end": 19.56,
+   "text": "Oh. Yeah, yeah.",
+   "caption": "Oh. Yeah, yeah.",
+   "words": [
+    {
+     "w": "Oh.",
+     "s": 16.84,
+     "e": 17.24
+    },
+    {
+     "w": "Yeah,",
+     "s": 17.24,
+     "e": 18.47
+    },
+    {
+     "w": "yeah.",
+     "s": 18.47,
+     "e": 19.56
+    }
+   ],
+   "cap": {
+    "start": 16.833,
+    "duration": 3.333
+   },
+   "peak": {
+    "t": 18.7,
+    "db": -17.6
+   }
+  },
+  {
+   "i": 12,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 21.62,
+   "end": 23.12,
+   "text": "Thanks for the help, man.",
+   "caption": "Thanks for the help, man.",
+   "words": [
+    {
+     "w": "Thanks",
+     "s": 21.62,
+     "e": 21.62
+    },
+    {
+     "w": "for",
+     "s": 21.62,
+     "e": 21.62
+    },
+    {
+     "w": "the",
+     "s": 21.62,
+     "e": 21.7
+    },
+    {
+     "w": "help,",
+     "s": 21.7,
+     "e": 22.23
+    },
+    {
+     "w": "man.",
+     "s": 22.23,
+     "e": 23.12
+    }
+   ],
+   "cap": {
+    "start": 21.633,
+    "duration": 1.567
+   },
+   "peak": {
+    "t": 21.8,
+    "db": -15.8
+   }
+  },
+  {
+   "i": 13,
+   "speaker": "PANDA",
+   "style": "deadpan",
+   "start": 23.2,
+   "end": 24,
+   "text": "Yeah, whatever. Bye.",
+   "caption": "Yeah, whatever. Bye.",
+   "words": [
+    {
+     "w": "Yeah,",
+     "s": 23.2,
+     "e": 23.34
+    },
+    {
+     "w": "whatever.",
+     "s": 23.34,
+     "e": 23.81
+    },
+    {
+     "w": "Bye.",
+     "s": 23.81,
+     "e": 24
+    }
+   ],
+   "cap": {
+    "start": 23.2,
+    "duration": 1.2
+   },
+   "peak": {
+    "t": 23.9,
+    "db": -14.2
+   }
+  },
+  {
+   "i": 14,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 24.4,
+   "end": 25.9,
+   "text": "Excuse me. Coming through.",
+   "caption": "Excuse me. Coming through.",
+   "words": [
+    {
+     "w": "Excuse",
+     "s": 24.4,
+     "e": 24.48
+    },
+    {
+     "w": "me.",
+     "s": 24.48,
+     "e": 24.77
+    },
+    {
+     "w": "Coming",
+     "s": 24.77,
+     "e": 25.23
+    },
+    {
+     "w": "through.",
+     "s": 25.23,
+     "e": 25.9
+    }
+   ],
+   "cap": {
+    "start": 24.4,
+    "duration": 1.5
+   },
+   "peak": {
+    "t": 25.367,
+    "db": -12
+   }
+  },
+  {
+   "i": 15,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 25.9,
+   "end": 27.78,
+   "text": "What? What? Did",
+   "caption": "What? What?",
+   "words": [
+    {
+     "w": "What?",
+     "s": 25.9,
+     "e": 26.51
+    },
+    {
+     "w": "What?",
+     "s": 26.51,
+     "e": 27.78
+    },
+    {
+     "w": "Did",
+     "s": 27.78,
+     "e": 27.81
+    }
+   ],
+   "cap": {
+    "start": 25.9,
+    "duration": 1.867
+   },
+   "peak": {
+    "t": 26.8,
+    "db": -13.7
+   }
+  },
+  {
+   "i": 16,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 27.78,
+   "end": 28.7,
+   "text": "Did you pay for the whole row?",
+   "caption": "Did you pay for the whole row?",
+   "words": [
+    {
+     "w": "Did",
+     "s": 27.78,
+     "e": 27.81
+    },
+    {
+     "w": "you",
+     "s": 27.81,
+     "e": 27.93
+    },
+    {
+     "w": "pay",
+     "s": 27.93,
+     "e": 28.03
+    },
+    {
+     "w": "for",
+     "s": 28.03,
+     "e": 28.14
+    },
+    {
+     "w": "the",
+     "s": 28.14,
+     "e": 28.25
+    },
+    {
+     "w": "whole",
+     "s": 28.25,
+     "e": 28.44
+    },
+    {
+     "w": "row?",
+     "s": 28.44,
+     "e": 28.7
+    }
+   ],
+   "cap": {
+    "start": 27.767,
+    "duration": 1.3
+   },
+   "peak": {
+    "t": 28.6,
+    "db": -11
+   }
+  },
+  {
+   "i": 17,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 29.08,
+   "end": 30.94,
+   "text": "Ho-ho! Funny guy, huh?",
+   "caption": "Ho-ho! Funny guy, huh?",
+   "words": [
+    {
+     "w": "Ho-ho!",
+     "s": 29.08,
+     "e": 29.64
+    },
+    {
+     "w": "Funny",
+     "s": 29.64,
+     "e": 30.23
+    },
+    {
+     "w": "guy,",
+     "s": 30.23,
+     "e": 30.63
+    },
+    {
+     "w": "huh?",
+     "s": 30.63,
+     "e": 30.94
+    }
+   ],
+   "cap": {
+    "start": 29.067,
+    "duration": 2.167
+   },
+   "peak": {
+    "t": 30.9,
+    "db": -12.3
+   }
+  },
+  {
+   "i": 18,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 31.24,
+   "end": 33.34,
+   "text": "Hey, Mr. Comedian, I got a joke for you.",
+   "caption": "Hey, Mr. Comedian, I got a joke for you.",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 31.24,
+     "e": 31.32
+    },
+    {
+     "w": "Mr.",
+     "s": 31.32,
+     "e": 31.54
+    },
+    {
+     "w": "Comedian,",
+     "s": 31.54,
+     "e": 32.14
+    },
+    {
+     "w": "I",
+     "s": 32.14,
+     "e": 32.2
+    },
+    {
+     "w": "got",
+     "s": 32.2,
+     "e": 32.44
+    },
+    {
+     "w": "a",
+     "s": 32.44,
+     "e": 32.45
+    },
+    {
+     "w": "joke",
+     "s": 32.45,
+     "e": 32.87
+    },
+    {
+     "w": "for",
+     "s": 32.87,
+     "e": 32.87
+    },
+    {
+     "w": "you.",
+     "s": 32.87,
+     "e": 33.34
+    }
+   ],
+   "cap": {
+    "start": 31.233,
+    "duration": 2.3
+   },
+   "peak": {
+    "t": 31.367,
+    "db": -17.2
+   }
+  },
+  {
+   "i": 19,
+   "speaker": "JOGO",
+   "style": "shout",
+   "start": 33.54,
+   "end": 34.44,
+   "text": "Here comes a punchline.",
+   "caption": "Here comes a punchline.",
+   "words": [
+    {
+     "w": "Here",
+     "s": 33.54,
+     "e": 33.62
+    },
+    {
+     "w": "comes",
+     "s": 33.62,
+     "e": 33.79
+    },
+    {
+     "w": "a",
+     "s": 33.79,
+     "e": 33.84
+    },
+    {
+     "w": "punchline.",
+     "s": 33.84,
+     "e": 34.44
+    }
+   ],
+   "cap": {
+    "start": 33.533,
+    "duration": 1.133
+   },
+   "peak": {
+    "t": 33.6,
+    "db": -14.6
+   }
+  },
+  {
+   "i": 20,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 34.66,
+   "end": 36.14,
+   "text": "Oh! Ha-ha!",
+   "caption": "Oh! Ha-ha!",
+   "words": [
+    {
+     "w": "Oh!",
+     "s": 34.66,
+     "e": 35.18
+    },
+    {
+     "w": "Ha-ha!",
+     "s": 35.18,
+     "e": 36.14
+    }
+   ],
+   "cap": {
+    "start": 34.667,
+    "duration": 1.767
+   },
+   "peak": {
+    "t": 34.667,
+    "db": -10
+   }
+  },
+  {
+   "i": 21,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 36.42,
+   "end": 38.18,
+   "text": "Bye-da-bye! See ya, chump.",
+   "caption": "Bye-da-bye! See ya, chump.",
+   "words": [
+    {
+     "w": "Bye-da-bye!",
+     "s": 36.42,
+     "e": 37.1
+    },
+    {
+     "w": "See",
+     "s": 37.1,
+     "e": 37.31
+    },
+    {
+     "w": "ya,",
+     "s": 37.31,
+     "e": 37.65
+    },
+    {
+     "w": "chump.",
+     "s": 37.65,
+     "e": 38.18
+    }
+   ],
+   "cap": {
+    "start": 36.433,
+    "duration": 2.333
+   },
+   "peak": {
+    "t": 36.567,
+    "db": -12.8
+   }
+  },
+  {
+   "i": 22,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 40.66,
+   "end": 44.32,
+   "text": "Hi. I have a ticket for a 6 p.m. screening of Who Gives a Ship?",
+   "caption": "Hi. I have a ticket for a 6 p.m. screening of Who Gives a Ship?",
+   "words": [
+    {
+     "w": "Hi.",
+     "s": 40.66,
+     "e": 41.21
+    },
+    {
+     "w": "I",
+     "s": 41.21,
+     "e": 41.27
+    },
+    {
+     "w": "have",
+     "s": 41.27,
+     "e": 41.49
+    },
+    {
+     "w": "a",
+     "s": 41.49,
+     "e": 41.56
+    },
+    {
+     "w": "ticket",
+     "s": 41.56,
+     "e": 42
+    },
+    {
+     "w": "for",
+     "s": 42,
+     "e": 42.25
+    },
+    {
+     "w": "a",
+     "s": 42.25,
+     "e": 42.29
+    },
+    {
+     "w": "6",
+     "s": 42.29,
+     "e": 42.5
+    },
+    {
+     "w": "p.m.",
+     "s": 42.5,
+     "e": 43.01
+    },
+    {
+     "w": "screening",
+     "s": 43.01,
+     "e": 43.32
+    },
+    {
+     "w": "of",
+     "s": 43.32,
+     "e": 43.62
+    },
+    {
+     "w": "Who",
+     "s": 43.62,
+     "e": 43.75
+    },
+    {
+     "w": "Gives",
+     "s": 43.75,
+     "e": 43.96
+    },
+    {
+     "w": "a",
+     "s": 43.96,
+     "e": 44.02
+    },
+    {
+     "w": "Ship?",
+     "s": 44.02,
+     "e": 44.32
+    }
+   ],
+   "cap": {
+    "start": 40.667,
+    "duration": 4.267
+   },
+   "peak": {
+    "t": 41.033,
+    "db": -13.7
+   }
+  },
+  {
+   "i": 23,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 45.44,
+   "end": 48.02,
+   "text": "Sorry, that screening ended four hours ago.",
+   "caption": "Sorry, that screening ended four hours ago.",
+   "words": [
+    {
+     "w": "Sorry,",
+     "s": 45.44,
+     "e": 45.44
+    },
+    {
+     "w": "that",
+     "s": 45.44,
+     "e": 45.52
+    },
+    {
+     "w": "screening",
+     "s": 45.52,
+     "e": 46.27
+    },
+    {
+     "w": "ended",
+     "s": 46.27,
+     "e": 46.65
+    },
+    {
+     "w": "four",
+     "s": 46.65,
+     "e": 47.07
+    },
+    {
+     "w": "hours",
+     "s": 47.07,
+     "e": 47.47
+    },
+    {
+     "w": "ago.",
+     "s": 47.47,
+     "e": 48.02
+    }
+   ],
+   "cap": {
+    "start": 45.433,
+    "duration": 3.2
+   },
+   "peak": {
+    "t": 47.3,
+    "db": -17.4
+   }
+  },
+  {
+   "i": 24,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 48.84,
+   "end": 49.96,
+   "text": "Are you crying?",
+   "caption": "Are you crying?",
+   "words": [
+    {
+     "w": "Are",
+     "s": 48.84,
+     "e": 48.84
+    },
+    {
+     "w": "you",
+     "s": 48.84,
+     "e": 48.92
+    },
+    {
+     "w": "crying?",
+     "s": 48.92,
+     "e": 49.96
+    }
+   ],
+   "cap": {
+    "start": 48.833,
+    "duration": 1.733
+   },
+   "peak": {
+    "t": 49.767,
+    "db": -17.8
+   }
+  },
+  {
+   "i": 25,
+   "speaker": "KUSAKABE",
+   "style": "deadpan",
+   "start": 50.92,
+   "end": 51.84,
+   "text": "Maybe a little.",
+   "caption": "Maybe a little.",
+   "words": [
+    {
+     "w": "Maybe",
+     "s": 50.92,
+     "e": 50.92
+    },
+    {
+     "w": "a",
+     "s": 50.92,
+     "e": 51
+    },
+    {
+     "w": "little.",
+     "s": 51,
+     "e": 51.84
+    }
+   ],
+   "cap": {
+    "start": 50.933,
+    "duration": 1.4
+   },
+   "peak": {
+    "t": 51.5,
+    "db": -15.2
+   }
+  },
+  {
+   "i": 26,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 52.34,
+   "end": 57.24,
+   "text": "Sorry, but we have a strict zero-tolerance policy against whining and or pouting.",
+   "caption": "Sorry, but we have a strict zero-tolerance policy against whining and/or pouting.",
+   "words": [
+    {
+     "w": "Sorry,",
+     "s": 52.34,
+     "e": 52.48
+    },
+    {
+     "w": "but",
+     "s": 52.48,
+     "e": 52.75
+    },
+    {
+     "w": "we",
+     "s": 52.75,
+     "e": 52.95
+    },
+    {
+     "w": "have",
+     "s": 52.95,
+     "e": 53.3
+    },
+    {
+     "w": "a",
+     "s": 53.3,
+     "e": 53.55
+    },
+    {
+     "w": "strict",
+     "s": 53.55,
+     "e": 53.98
+    },
+    {
+     "w": "zero-tolerance",
+     "s": 53.98,
+     "e": 55.11
+    },
+    {
+     "w": "policy",
+     "s": 55.11,
+     "e": 55.62
+    },
+    {
+     "w": "against",
+     "s": 55.62,
+     "e": 56.01
+    },
+    {
+     "w": "whining",
+     "s": 56.01,
+     "e": 56.45
+    },
+    {
+     "w": "and",
+     "s": 56.45,
+     "e": 56.55
+    },
+    {
+     "w": "or",
+     "s": 56.55,
+     "e": 56.66
+    },
+    {
+     "w": "pouting.",
+     "s": 56.66,
+     "e": 57.24
+    }
+   ],
+   "cap": {
+    "start": 52.333,
+    "duration": 5.3
+   },
+   "peak": {
+    "t": 52.6,
+    "db": -13.7
+   }
+  },
+  {
+   "i": 27,
+   "speaker": "PANDA",
+   "style": "normal",
+   "start": 57.64,
+   "end": 58.84,
+   "text": "I'll have to ask you to leave.",
+   "caption": "I'll have to ask you to leave.",
+   "words": [
+    {
+     "w": "I'll",
+     "s": 57.64,
+     "e": 57.72
+    },
+    {
+     "w": "have",
+     "s": 57.72,
+     "e": 57.72
+    },
+    {
+     "w": "to",
+     "s": 57.72,
+     "e": 57.84
+    },
+    {
+     "w": "ask",
+     "s": 57.84,
+     "e": 58.02
+    },
+    {
+     "w": "you",
+     "s": 58.02,
+     "e": 58.25
+    },
+    {
+     "w": "to",
+     "s": 58.25,
+     "e": 58.32
+    },
+    {
+     "w": "leave.",
+     "s": 58.32,
+     "e": 58.84
+    }
+   ],
+   "cap": {
+    "start": 57.633,
+    "duration": 1.8
+   },
+   "peak": {
+    "t": 57.733,
+    "db": -19.8
+   }
+  },
+  {
+   "i": 28,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 60,
+   "end": 61.08,
+   "text": "Oh! Ha-ha-ha!",
+   "caption": "Oh! Ha-ha-ha!",
+   "words": [
+    {
+     "w": "Oh!",
+     "s": 60,
+     "e": 60
+    },
+    {
+     "w": "Ha-ha-ha!",
+     "s": 60,
+     "e": 61.08
+    }
+   ],
+   "cap": {
+    "start": 60,
+    "duration": 1.233
+   },
+   "peak": {
+    "t": 60.733,
+    "db": -12
+   }
+  },
+  {
+   "i": 29,
+   "speaker": "KUSAKABE",
+   "style": "normal",
+   "start": 61.24,
+   "end": 62.04,
+   "text": "Sorry, after-",
+   "caption": "Sorry, after—",
+   "words": [
+    {
+     "w": "Sorry,",
+     "s": 61.24,
+     "e": 61.58
+    },
+    {
+     "w": "after-",
+     "s": 61.58,
+     "e": 62.04
+    }
+   ],
+   "cap": {
+    "start": 61.233,
+    "duration": 0.8
+   },
+   "peak": {
+    "t": 61.5,
+    "db": -11
+   }
+  },
+  {
+   "i": 30,
+   "speaker": "JOGO",
+   "style": "normal",
+   "start": 62.04,
+   "end": 63.58,
+   "text": "Shh! Just... just shut up.",
+   "caption": "Shh! Just… just shut up.",
+   "words": [
+    {
+     "w": "Shh!",
+     "s": 62.04,
+     "e": 62.32
+    },
+    {
+     "w": "Just...",
+     "s": 62.32,
+     "e": 62.94
+    },
+    {
+     "w": "just",
+     "s": 62.94,
+     "e": 63.27
+    },
+    {
+     "w": "shut",
+     "s": 63.27,
+     "e": 63.32
+    },
+    {
+     "w": "up.",
+     "s": 63.32,
+     "e": 63.58
+    }
+   ],
+   "cap": {
+    "start": 62.033,
+    "duration": 1.8
+   },
+   "peak": {
+    "t": 62.067,
+    "db": -19.8
+   }
+  },
+  {
+   "i": 31,
+   "speaker": "TAG",
+   "style": "normal",
+   "start": 63.84,
+   "end": 64.38,
+   "text": "Laptical!",
+   "caption": "(Glopsicle!)",
+   "words": [
+    {
+     "w": "Laptical!",
+     "s": 63.84,
+     "e": 64.38
+    }
+   ],
+   "cap": {
+    "start": 63.833,
+    "duration": 1.551
+   },
+   "peak": {
+    "t": 63.933,
+    "db": -10.6
+   }
+  }
+ ],
+ "pauses": [
+  {
+   "after": 1,
+   "start": 2.86,
+   "end": 3.38,
+   "len": 0.52
+  },
+  {
+   "after": 6,
+   "start": 7.74,
+   "end": 8.54,
+   "len": 0.8
+  },
+  {
+   "after": 8,
+   "start": 10.28,
+   "end": 11.96,
+   "len": 1.68
+  },
+  {
+   "after": 9,
+   "start": 12.68,
+   "end": 13.78,
+   "len": 1.1
+  },
+  {
+   "after": 10,
+   "start": 16.36,
+   "end": 16.84,
+   "len": 0.48
+  },
+  {
+   "after": 11,
+   "start": 19.56,
+   "end": 21.62,
+   "len": 2.06
+  },
+  {
+   "after": 13,
+   "start": 24,
+   "end": 24.4,
+   "len": 0.4
+  },
+  {
+   "after": 16,
+   "start": 28.7,
+   "end": 29.08,
+   "len": 0.38
+  },
+  {
+   "after": 21,
+   "start": 38.18,
+   "end": 40.66,
+   "len": 2.48
+  },
+  {
+   "after": 22,
+   "start": 44.32,
+   "end": 45.44,
+   "len": 1.12
+  },
+  {
+   "after": 23,
+   "start": 48.02,
+   "end": 48.84,
+   "len": 0.82
+  },
+  {
+   "after": 24,
+   "start": 49.96,
+   "end": 50.92,
+   "len": 0.96
+  },
+  {
+   "after": 25,
+   "start": 51.84,
+   "end": 52.34,
+   "len": 0.5
+  },
+  {
+   "after": 26,
+   "start": 57.24,
+   "end": 57.64,
+   "len": 0.4
+  },
+  {
+   "after": 27,
+   "start": 58.84,
+   "end": 60,
+   "len": 1.16
+  }
+ ],
+ "loudEvents": [
+  {
+   "start": 10.7,
+   "end": 10.933,
+   "peak": 10.7,
+   "peakDb": -10.2
+  }
+ ]
+}

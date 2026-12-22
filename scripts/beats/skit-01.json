@@ -1,0 +1,2344 @@
+{
+ "skit": "skit-01",
+ "title": "Beefing with a one-year-old",
+ "subtitle": "Gojo meets Megumi",
+ "audio": {
+  "source": "1.wav",
+  "play": "assets/audio/1-norm.wav",
+  "duration": 67.056327,
+  "sampleRate": 44100,
+  "channels": 2,
+  "loudnorm": "I=-16:TP=-1.5:LRA=11"
+ },
+ "whisper": {
+  "engine": "whisper-cli (whisper.cpp)",
+  "model": "ggml-large-v3-turbo-q5_0",
+  "language": "en",
+  "segments": 35,
+  "words": 264
+ },
+ "fps": 30,
+ "cast": {
+  "TOJI": {
+   "name": "Toji",
+   "fill": "#F2D2A9",
+   "ink": "#5E3614"
+  },
+  "GOJO": {
+   "name": "Gojo",
+   "fill": "#A6DCFF",
+   "ink": "#143A73"
+  },
+  "MEGUMI": {
+   "name": "Megumi",
+   "fill": "#AEF5E8",
+   "ink": "#0D4A47"
+  },
+  "IJICHI": {
+   "name": "Ijichi",
+   "fill": "#D9CCFF",
+   "ink": "#3B2B6E"
+  },
+  "TAG": {
+   "name": "Glopsicle",
+   "fill": "#D0BCFF",
+   "ink": "#381E72"
+  }
+ },
+ "counts": {
+  "lines": 34,
+  "words": 266,
+  "pauses": 7,
+  "loudEvents": 2,
+  "shots": 24,
+  "angles": "ABCDEF"
+ },
+ "shots": [
+  {
+   "id": "s1-shot-01",
+   "angle": "B",
+   "start": 0,
+   "duration": 5.867,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "desc": "Side-profile wide, café: Toji dumps tiny Megumi on Gojo's table and strolls off waving a racetrack slip"
+  },
+  {
+   "id": "s1-shot-02",
+   "angle": "C",
+   "start": 5.867,
+   "duration": 1.833,
+   "lines": [
+    3
+   ],
+   "desc": "Medium two-shot behind the café table: baby Megumi deadpan, Gojo smug"
+  },
+  {
+   "id": "s1-shot-03",
+   "angle": "D",
+   "start": 7.7,
+   "duration": 1.4,
+   "lines": [
+    4
+   ],
+   "desc": "OTS past Megumi's spiky hair: Gojo's round sunglasses slide down, shocked Six Eyes"
+  },
+  {
+   "id": "s1-shot-04",
+   "angle": "F",
+   "start": 9.1,
+   "duration": 0.933,
+   "lines": [
+    5
+   ],
+   "desc": "Tight solo: Megumi deadpan, birthday tomorrow"
+  },
+  {
+   "id": "s1-shot-05",
+   "angle": "D",
+   "start": 10.033,
+   "duration": 2.5,
+   "lines": [
+    6
+   ],
+   "desc": "OTS past Gojo's shoulder and hair: Megumi tiny and unbothered"
+  },
+  {
+   "id": "s1-shot-06",
+   "angle": "E",
+   "start": 12.533,
+   "duration": 4.967,
+   "lines": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "desc": "Low-angle table shot looking up at Megumi: a Divine Dog pops out from under the tablecloth per brag"
+  },
+  {
+   "id": "s1-shot-07",
+   "angle": "E",
+   "start": 17.5,
+   "duration": 4.1,
+   "lines": [
+    12
+   ],
+   "desc": "Low-angle push-in: each counted number summons another jagged ink Divine Dog; BOOM"
+  },
+  {
+   "id": "s1-shot-08",
+   "angle": "A",
+   "start": 21.6,
+   "duration": 2.167,
+   "lines": [
+    13
+   ],
+   "desc": "Bird's-eye flashback: Toji betting baby Megumi at a Zenin poker table"
+  },
+  {
+   "id": "s1-shot-09",
+   "angle": "E",
+   "start": 23.767,
+   "duration": 1.133,
+   "lines": [
+    14
+   ],
+   "desc": "Dutch angle: Megumi's ferocious manga close-up, gritted teeth, focus lines"
+  },
+  {
+   "id": "s1-shot-10",
+   "angle": "F",
+   "start": 24.9,
+   "duration": 3.1,
+   "lines": [
+    15
+   ],
+   "desc": "Extreme close-up: Megumi's eye, 'I still remember the womb'"
+  },
+  {
+   "id": "s1-shot-11",
+   "angle": "B",
+   "start": 28,
+   "duration": 1.933,
+   "lines": [
+    16
+   ],
+   "desc": "Side-profile wide: Ijichi arrives at the table and bows"
+  },
+  {
+   "id": "s1-shot-12",
+   "angle": "C",
+   "start": 29.933,
+   "duration": 5.767,
+   "lines": [
+    17,
+    18
+   ],
+   "desc": "Medium two-shot: Megumi orders for 'mommy' and himself, Ijichi writes solemnly"
+  },
+  {
+   "id": "s1-shot-13",
+   "angle": "D",
+   "start": 35.7,
+   "duration": 1.667,
+   "lines": [
+    19
+   ],
+   "desc": "OTS past Ijichi's shoulder: Gojo suggests a lemon"
+  },
+  {
+   "id": "s1-shot-14",
+   "angle": "C",
+   "start": 37.367,
+   "duration": 3.9,
+   "lines": [
+    20,
+    21
+   ],
+   "desc": "Two-shot: Ijichi bows deep in respect to the toddler"
+  },
+  {
+   "id": "s1-shot-15",
+   "angle": "F",
+   "start": 41.267,
+   "duration": 1.7,
+   "lines": [
+    22
+   ],
+   "desc": "Tight solo: Megumi, smug, demands the wine list"
+  },
+  {
+   "id": "s1-shot-16",
+   "angle": "B",
+   "start": 42.967,
+   "duration": 1.033,
+   "lines": [
+    23
+   ],
+   "desc": "Side-profile wide: Ijichi hurries off; Gojo stacks absurd parfaits"
+  },
+  {
+   "id": "s1-shot-17",
+   "angle": "D",
+   "start": 44,
+   "duration": 1.567,
+   "lines": [
+    24
+   ],
+   "desc": "OTS past Megumi holding a wine glass: Gojo objects"
+  },
+  {
+   "id": "s1-shot-18",
+   "angle": "F",
+   "start": 45.567,
+   "duration": 1.333,
+   "lines": [
+    25
+   ],
+   "desc": "Tight solo: Megumi, wine glass, 'narc'"
+  },
+  {
+   "id": "s1-shot-19",
+   "angle": "E",
+   "start": 46.9,
+   "duration": 3.8,
+   "lines": [
+    26
+   ],
+   "desc": "Dutch push-in: Megumi slides the M3 contract card CHILD SUPPORT (JUJUTSU HIGH) $500/mo"
+  },
+  {
+   "id": "s1-shot-20",
+   "angle": "C",
+   "start": 50.7,
+   "duration": 2.133,
+   "lines": [
+    27
+   ],
+   "desc": "Two-shot: Gojo refuses"
+  },
+  {
+   "id": "s1-shot-21",
+   "angle": "F",
+   "start": 52.833,
+   "duration": 3.267,
+   "lines": [
+    28,
+    29
+   ],
+   "desc": "Tight solo: Megumi's lip quivers"
+  },
+  {
+   "id": "s1-shot-22",
+   "angle": "A",
+   "start": 56.1,
+   "duration": 3.833,
+   "lines": [
+    30,
+    31
+   ],
+   "desc": "Bird's-eye restaurant: Megumi wails, every diner silhouette glares at Gojo"
+  },
+  {
+   "id": "s1-shot-23",
+   "angle": "F",
+   "start": 59.933,
+   "duration": 4.4,
+   "lines": [
+    32
+   ],
+   "desc": "Tight solo: Megumi calmly pockets the cash"
+  },
+  {
+   "id": "s1-shot-24",
+   "angle": "F",
+   "start": 64.333,
+   "duration": 2.723,
+   "lines": [
+    33
+   ],
+   "desc": "Final freeze, present day: 15-year-old Megumi holds out an open hand; Gojo pays, deadpan"
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "TOJI",
+   "style": "normal",
+   "start": 0,
+   "end": 2.36,
+   "text": "I'm gonna go powder my who's a what's it. Can you watch my whatchamacallit?",
+   "caption": "I'm gonna go powder my who's a what's it. Can you watch my whatchamacallit?",
+   "words": [
+    {
+     "w": "I'm",
+     "s": 0,
+     "e": 0.14
+    },
+    {
+     "w": "gonna",
+     "s": 0.14,
+     "e": 0.33
+    },
+    {
+     "w": "go",
+     "s": 0.33,
+     "e": 0.4
+    },
+    {
+     "w": "powder",
+     "s": 0.4,
+     "e": 0.65
+    },
+    {
+     "w": "my",
+     "s": 0.65,
+     "e": 0.73
+    },
+    {
+     "w": "who's",
+     "s": 0.73,
+     "e": 0.93
+    },
+    {
+     "w": "a",
+     "s": 0.93,
+     "e": 0.97
+    },
+    {
+     "w": "what's",
+     "s": 0.97,
+     "e": 1.22
+    },
+    {
+     "w": "it.",
+     "s": 1.22,
+     "e": 1.44
+    },
+    {
+     "w": "Can",
+     "s": 1.44,
+     "e": 1.51
+    },
+    {
+     "w": "you",
+     "s": 1.51,
+     "e": 1.6
+    },
+    {
+     "w": "watch",
+     "s": 1.6,
+     "e": 1.75
+    },
+    {
+     "w": "my",
+     "s": 1.75,
+     "e": 1.81
+    },
+    {
+     "w": "whatchamacallit?",
+     "s": 1.81,
+     "e": 2.36
+    }
+   ],
+   "cap": {
+    "start": 0,
+    "duration": 2.433
+   },
+   "peak": {
+    "t": 0.533,
+    "db": -11
+   }
+  },
+  {
+   "i": 1,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 2.42,
+   "end": 3.38,
+   "text": "Do you mean your infant child?",
+   "caption": "Do you mean your infant child?",
+   "words": [
+    {
+     "w": "Do",
+     "s": 2.42,
+     "e": 2.54
+    },
+    {
+     "w": "you",
+     "s": 2.54,
+     "e": 2.56
+    },
+    {
+     "w": "mean",
+     "s": 2.56,
+     "e": 2.69
+    },
+    {
+     "w": "your",
+     "s": 2.69,
+     "e": 2.88
+    },
+    {
+     "w": "infant",
+     "s": 2.88,
+     "e": 3.06
+    },
+    {
+     "w": "child?",
+     "s": 3.06,
+     "e": 3.38
+    }
+   ],
+   "cap": {
+    "start": 2.433,
+    "duration": 1.2
+   },
+   "peak": {
+    "t": 2.633,
+    "db": -19
+   }
+  },
+  {
+   "i": 2,
+   "speaker": "TOJI",
+   "style": "deadpan",
+   "start": 3.62,
+   "end": 4.92,
+   "text": "Sure, whatever floats your thingamajig.",
+   "caption": "Sure, whatever floats your thingamajig.",
+   "words": [
+    {
+     "w": "Sure,",
+     "s": 3.62,
+     "e": 3.76
+    },
+    {
+     "w": "whatever",
+     "s": 3.76,
+     "e": 3.95
+    },
+    {
+     "w": "floats",
+     "s": 3.95,
+     "e": 4.18
+    },
+    {
+     "w": "your",
+     "s": 4.18,
+     "e": 4.34
+    },
+    {
+     "w": "thingamajig.",
+     "s": 4.34,
+     "e": 4.92
+    }
+   ],
+   "cap": {
+    "start": 3.633,
+    "duration": 1.9
+   },
+   "peak": {
+    "t": 4.167,
+    "db": -11.5
+   }
+  },
+  {
+   "i": 3,
+   "speaker": "MEGUMI",
+   "style": "deadpan",
+   "start": 5.94,
+   "end": 7.64,
+   "text": "Mommy hates you, by the way. She told me that personally.",
+   "caption": "Mommy hates you, by the way. She told me that personally.",
+   "words": [
+    {
+     "w": "Mommy",
+     "s": 5.94,
+     "e": 5.94
+    },
+    {
+     "w": "hates",
+     "s": 5.94,
+     "e": 5.94
+    },
+    {
+     "w": "you,",
+     "s": 5.94,
+     "e": 6.08
+    },
+    {
+     "w": "by",
+     "s": 6.08,
+     "e": 6.13
+    },
+    {
+     "w": "the",
+     "s": 6.13,
+     "e": 6.34
+    },
+    {
+     "w": "way.",
+     "s": 6.34,
+     "e": 6.82
+    },
+    {
+     "w": "She",
+     "s": 6.82,
+     "e": 6.91
+    },
+    {
+     "w": "told",
+     "s": 6.91,
+     "e": 7.03
+    },
+    {
+     "w": "me",
+     "s": 7.03,
+     "e": 7.19
+    },
+    {
+     "w": "that",
+     "s": 7.19,
+     "e": 7.21
+    },
+    {
+     "w": "personally.",
+     "s": 7.21,
+     "e": 7.64
+    }
+   ],
+   "cap": {
+    "start": 5.933,
+    "duration": 1.833
+   },
+   "peak": {
+    "t": 7.267,
+    "db": -15.5
+   }
+  },
+  {
+   "i": 4,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 7.76,
+   "end": 9.16,
+   "text": "You are one singular year old.",
+   "caption": "You are one singular year old.",
+   "words": [
+    {
+     "w": "You",
+     "s": 7.76,
+     "e": 7.9
+    },
+    {
+     "w": "are",
+     "s": 7.9,
+     "e": 7.96
+    },
+    {
+     "w": "one",
+     "s": 7.96,
+     "e": 8.12
+    },
+    {
+     "w": "singular",
+     "s": 8.12,
+     "e": 8.57
+    },
+    {
+     "w": "year",
+     "s": 8.57,
+     "e": 8.78
+    },
+    {
+     "w": "old.",
+     "s": 8.78,
+     "e": 9.16
+    }
+   ],
+   "cap": {
+    "start": 7.767,
+    "duration": 1.4
+   },
+   "peak": {
+    "t": 8.133,
+    "db": -11.9
+   }
+  },
+  {
+   "i": 5,
+   "speaker": "MEGUMI",
+   "style": "deadpan",
+   "start": 9.18,
+   "end": 10.06,
+   "text": "My birthday's tomorrow, actually.",
+   "caption": "My birthday's tomorrow, actually.",
+   "words": [
+    {
+     "w": "My",
+     "s": 9.18,
+     "e": 9.32
+    },
+    {
+     "w": "birthday's",
+     "s": 9.32,
+     "e": 9.47
+    },
+    {
+     "w": "tomorrow,",
+     "s": 9.47,
+     "e": 9.73
+    },
+    {
+     "w": "actually.",
+     "s": 9.73,
+     "e": 10.06
+    }
+   ],
+   "cap": {
+    "start": 9.167,
+    "duration": 0.933
+   },
+   "peak": {
+    "t": 9.7,
+    "db": -14.1
+   }
+  },
+  {
+   "i": 6,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 10.1,
+   "end": 12.52,
+   "text": "She doesn't confide in you about anything. Also, how are you talking?",
+   "caption": "She doesn't confide in you about anything. Also, how are you talking?",
+   "words": [
+    {
+     "w": "She",
+     "s": 10.1,
+     "e": 10.24
+    },
+    {
+     "w": "doesn't",
+     "s": 10.24,
+     "e": 10.43
+    },
+    {
+     "w": "confide",
+     "s": 10.43,
+     "e": 10.68
+    },
+    {
+     "w": "in",
+     "s": 10.68,
+     "e": 10.75
+    },
+    {
+     "w": "you",
+     "s": 10.75,
+     "e": 10.86
+    },
+    {
+     "w": "about",
+     "s": 10.86,
+     "e": 11.03
+    },
+    {
+     "w": "anything.",
+     "s": 11.03,
+     "e": 11.54
+    },
+    {
+     "w": "Also,",
+     "s": 11.54,
+     "e": 11.74
+    },
+    {
+     "w": "how",
+     "s": 11.74,
+     "e": 11.85
+    },
+    {
+     "w": "are",
+     "s": 11.85,
+     "e": 11.99
+    },
+    {
+     "w": "you",
+     "s": 11.99,
+     "e": 12.1
+    },
+    {
+     "w": "talking?",
+     "s": 12.1,
+     "e": 12.52
+    }
+   ],
+   "cap": {
+    "start": 10.1,
+    "duration": 2.5
+   },
+   "peak": {
+    "t": 10.667,
+    "db": -12.2
+   }
+  },
+  {
+   "i": 7,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 12.6,
+   "end": 13.54,
+   "text": "They call me Baby Genius.",
+   "caption": "They call me Baby Genius.",
+   "words": [
+    {
+     "w": "They",
+     "s": 12.6,
+     "e": 12.74
+    },
+    {
+     "w": "call",
+     "s": 12.74,
+     "e": 12.86
+    },
+    {
+     "w": "me",
+     "s": 12.86,
+     "e": 12.94
+    },
+    {
+     "w": "Baby",
+     "s": 12.94,
+     "e": 13.11
+    },
+    {
+     "w": "Genius.",
+     "s": 13.11,
+     "e": 13.54
+    }
+   ],
+   "cap": {
+    "start": 12.6,
+    "duration": 1.167
+   },
+   "peak": {
+    "t": 12.833,
+    "db": -9.6
+   }
+  },
+  {
+   "i": 8,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 13.76,
+   "end": 14.3,
+   "text": "Who is they?",
+   "caption": "Who is they?",
+   "words": [
+    {
+     "w": "Who",
+     "s": 13.76,
+     "e": 13.77
+    },
+    {
+     "w": "is",
+     "s": 13.77,
+     "e": 13.9
+    },
+    {
+     "w": "they?",
+     "s": 13.9,
+     "e": 14.3
+    }
+   ],
+   "cap": {
+    "start": 13.767,
+    "duration": 0.6
+   },
+   "peak": {
+    "t": 14.133,
+    "db": -20
+   }
+  },
+  {
+   "i": 9,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 14.36,
+   "end": 15.26,
+   "text": "They call me Little Einstein.",
+   "caption": "They call me Little Einstein.",
+   "words": [
+    {
+     "w": "They",
+     "s": 14.36,
+     "e": 14.5
+    },
+    {
+     "w": "call",
+     "s": 14.5,
+     "e": 14.58
+    },
+    {
+     "w": "me",
+     "s": 14.58,
+     "e": 14.65
+    },
+    {
+     "w": "Little",
+     "s": 14.65,
+     "e": 14.86
+    },
+    {
+     "w": "Einstein.",
+     "s": 14.86,
+     "e": 15.26
+    }
+   ],
+   "cap": {
+    "start": 14.367,
+    "duration": 1.167
+   },
+   "peak": {
+    "t": 14.533,
+    "db": -13.7
+   }
+  },
+  {
+   "i": 10,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 15.54,
+   "end": 16.62,
+   "text": "Nobody calls you these things.",
+   "caption": "Nobody calls you these things.",
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 15.54,
+     "e": 15.68
+    },
+    {
+     "w": "calls",
+     "s": 15.68,
+     "e": 15.79
+    },
+    {
+     "w": "you",
+     "s": 15.79,
+     "e": 15.93
+    },
+    {
+     "w": "these",
+     "s": 15.93,
+     "e": 16.17
+    },
+    {
+     "w": "things.",
+     "s": 16.17,
+     "e": 16.62
+    }
+   ],
+   "cap": {
+    "start": 15.533,
+    "duration": 1.133
+   },
+   "peak": {
+    "t": 15.667,
+    "db": -11.7
+   }
+  },
+  {
+   "i": 11,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 16.68,
+   "end": 17.46,
+   "text": "Oh yeah? Oh yeah? Check it.",
+   "caption": "Oh yeah? Oh yeah? Check it.",
+   "words": [
+    {
+     "w": "Oh",
+     "s": 16.68,
+     "e": 16.8
+    },
+    {
+     "w": "yeah?",
+     "s": 16.8,
+     "e": 16.88
+    },
+    {
+     "w": "Oh",
+     "s": 16.88,
+     "e": 16.94
+    },
+    {
+     "w": "yeah?",
+     "s": 16.94,
+     "e": 17.14
+    },
+    {
+     "w": "Check",
+     "s": 17.14,
+     "e": 17.28
+    },
+    {
+     "w": "it.",
+     "s": 17.28,
+     "e": 17.46
+    }
+   ],
+   "cap": {
+    "start": 16.667,
+    "duration": 0.9
+   },
+   "peak": {
+    "t": 17.1,
+    "db": -10.5
+   }
+  },
+  {
+   "i": 12,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 17.58,
+   "end": 21.62,
+   "text": "A, B, C, D, E, F, G, 1, 2, skip a few, 99, 100, BOOM!",
+   "caption": "A, B, C, D, E, F, G, 1, 2, skip a few, 99, 100… BOOM!",
+   "words": [
+    {
+     "w": "A,",
+     "s": 17.58,
+     "e": 17.72
+    },
+    {
+     "w": "B,",
+     "s": 17.72,
+     "e": 17.96
+    },
+    {
+     "w": "C,",
+     "s": 17.96,
+     "e": 18.21
+    },
+    {
+     "w": "D,",
+     "s": 18.21,
+     "e": 18.46
+    },
+    {
+     "w": "E,",
+     "s": 18.46,
+     "e": 18.71
+    },
+    {
+     "w": "F,",
+     "s": 18.71,
+     "e": 19.02
+    },
+    {
+     "w": "G,",
+     "s": 19.02,
+     "e": 19.33
+    },
+    {
+     "w": "1,",
+     "s": 19.33,
+     "e": 19.56
+    },
+    {
+     "w": "2,",
+     "s": 19.56,
+     "e": 19.8
+    },
+    {
+     "w": "skip",
+     "s": 19.8,
+     "e": 20.01
+    },
+    {
+     "w": "a",
+     "s": 20.01,
+     "e": 20.05
+    },
+    {
+     "w": "few,",
+     "s": 20.05,
+     "e": 20.29
+    },
+    {
+     "w": "99,",
+     "s": 20.29,
+     "e": 20.67
+    },
+    {
+     "w": "100,",
+     "s": 20.67,
+     "e": 21.2
+    },
+    {
+     "w": "BOOM!",
+     "s": 21.2,
+     "e": 21.62
+    }
+   ],
+   "cap": {
+    "start": 17.567,
+    "duration": 4.1
+   },
+   "peak": {
+    "t": 21.567,
+    "db": -7.6
+   }
+  },
+  {
+   "i": 13,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 21.68,
+   "end": 23.82,
+   "text": "You're actually adopted. Did you know that? She won you in a card game.",
+   "caption": "You're actually adopted. Did you know that? She won you in a card game.",
+   "words": [
+    {
+     "w": "You're",
+     "s": 21.68,
+     "e": 21.82
+    },
+    {
+     "w": "actually",
+     "s": 21.82,
+     "e": 22.04
+    },
+    {
+     "w": "adopted.",
+     "s": 22.04,
+     "e": 22.34
+    },
+    {
+     "w": "Did",
+     "s": 22.34,
+     "e": 22.43
+    },
+    {
+     "w": "you",
+     "s": 22.43,
+     "e": 22.52
+    },
+    {
+     "w": "know",
+     "s": 22.52,
+     "e": 22.63
+    },
+    {
+     "w": "that?",
+     "s": 22.63,
+     "e": 22.9
+    },
+    {
+     "w": "She",
+     "s": 22.9,
+     "e": 23.12
+    },
+    {
+     "w": "won",
+     "s": 23.12,
+     "e": 23.14
+    },
+    {
+     "w": "you",
+     "s": 23.14,
+     "e": 23.26
+    },
+    {
+     "w": "in",
+     "s": 23.26,
+     "e": 23.34
+    },
+    {
+     "w": "a",
+     "s": 23.34,
+     "e": 23.39
+    },
+    {
+     "w": "card",
+     "s": 23.39,
+     "e": 23.53
+    },
+    {
+     "w": "game.",
+     "s": 23.53,
+     "e": 23.82
+    }
+   ],
+   "cap": {
+    "start": 21.667,
+    "duration": 2.167
+   },
+   "peak": {
+    "t": 22.233,
+    "db": -14.2
+   }
+  },
+  {
+   "i": 14,
+   "speaker": "MEGUMI",
+   "style": "shout",
+   "start": 23.84,
+   "end": 24.84,
+   "text": "You can't pull that crap on me!",
+   "caption": "You can't pull that crap on me!",
+   "words": [
+    {
+     "w": "You",
+     "s": 23.84,
+     "e": 23.98
+    },
+    {
+     "w": "can't",
+     "s": 23.98,
+     "e": 24.11
+    },
+    {
+     "w": "pull",
+     "s": 24.11,
+     "e": 24.3
+    },
+    {
+     "w": "that",
+     "s": 24.3,
+     "e": 24.41
+    },
+    {
+     "w": "crap",
+     "s": 24.41,
+     "e": 24.56
+    },
+    {
+     "w": "on",
+     "s": 24.56,
+     "e": 24.63
+    },
+    {
+     "w": "me!",
+     "s": 24.63,
+     "e": 24.84
+    }
+   ],
+   "cap": {
+    "start": 23.833,
+    "duration": 1.133
+   },
+   "peak": {
+    "t": 24.7,
+    "db": -12.4
+   }
+  },
+  {
+   "i": 15,
+   "speaker": "MEGUMI",
+   "style": "deadpan",
+   "start": 24.98,
+   "end": 26.5,
+   "text": "I still remember the womb.",
+   "caption": "I still remember the womb.",
+   "words": [
+    {
+     "w": "I",
+     "s": 24.98,
+     "e": 25.12
+    },
+    {
+     "w": "still",
+     "s": 25.12,
+     "e": 25.24
+    },
+    {
+     "w": "remember",
+     "s": 25.24,
+     "e": 25.8
+    },
+    {
+     "w": "the",
+     "s": 25.8,
+     "e": 25.99
+    },
+    {
+     "w": "womb.",
+     "s": 25.99,
+     "e": 26.5
+    }
+   ],
+   "cap": {
+    "start": 24.967,
+    "duration": 2.133
+   },
+   "peak": {
+    "t": 25.933,
+    "db": -12.7
+   }
+  },
+  {
+   "i": 16,
+   "speaker": "IJICHI",
+   "style": "normal",
+   "start": 28.08,
+   "end": 29.78,
+   "text": "Is the table ready to order?",
+   "caption": "Is the table ready to order?",
+   "words": [
+    {
+     "w": "Is",
+     "s": 28.08,
+     "e": 28.08
+    },
+    {
+     "w": "the",
+     "s": 28.08,
+     "e": 28.08
+    },
+    {
+     "w": "table",
+     "s": 28.08,
+     "e": 28.22
+    },
+    {
+     "w": "ready",
+     "s": 28.22,
+     "e": 28.45
+    },
+    {
+     "w": "to",
+     "s": 28.45,
+     "e": 28.71
+    },
+    {
+     "w": "order?",
+     "s": 28.71,
+     "e": 29.78
+    }
+   ],
+   "cap": {
+    "start": 28.067,
+    "duration": 1.933
+   },
+   "peak": {
+    "t": 29.5,
+    "db": -13.6
+   }
+  },
+  {
+   "i": 17,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 30,
+   "end": 33.04,
+   "text": "Well, she's busy powdering her who's a what's it, but she told me she wanted the salmon.",
+   "caption": "Well, she's busy powdering her who's a what's it, but she told me she wanted the salmon.",
+   "words": [
+    {
+     "w": "Well,",
+     "s": 30.14,
+     "e": 30.24
+    },
+    {
+     "w": "she's",
+     "s": 30.24,
+     "e": 30.46
+    },
+    {
+     "w": "busy",
+     "s": 30.46,
+     "e": 30.6
+    },
+    {
+     "w": "powdering",
+     "s": 30.6,
+     "e": 30.97
+    },
+    {
+     "w": "her",
+     "s": 30.97,
+     "e": 31.09
+    },
+    {
+     "w": "who's",
+     "s": 31.09,
+     "e": 31.29
+    },
+    {
+     "w": "a",
+     "s": 31.29,
+     "e": 31.44
+    },
+    {
+     "w": "what's",
+     "s": 31.44,
+     "e": 31.57
+    },
+    {
+     "w": "it,",
+     "s": 31.57,
+     "e": 31.8
+    },
+    {
+     "w": "but",
+     "s": 31.8,
+     "e": 31.91
+    },
+    {
+     "w": "she",
+     "s": 31.91,
+     "e": 32.02
+    },
+    {
+     "w": "told",
+     "s": 32.02,
+     "e": 32.17
+    },
+    {
+     "w": "me",
+     "s": 32.17,
+     "e": 32.24
+    },
+    {
+     "w": "she",
+     "s": 32.24,
+     "e": 32.45
+    },
+    {
+     "w": "wanted",
+     "s": 32.45,
+     "e": 32.57
+    },
+    {
+     "w": "the",
+     "s": 32.57,
+     "e": 32.68
+    },
+    {
+     "w": "salmon.",
+     "s": 32.68,
+     "e": 33.04
+    }
+   ],
+   "cap": {
+    "start": 30,
+    "duration": 3.233
+   },
+   "peak": {
+    "t": 30.433,
+    "db": -13
+   }
+  },
+  {
+   "i": 18,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 33.24,
+   "end": 34.38,
+   "text": "I think I'll have... A salad?",
+   "caption": "I think I'll have… a salad?",
+   "words": [
+    {
+     "w": "I",
+     "s": 33.24,
+     "e": 33.24
+    },
+    {
+     "w": "think",
+     "s": 33.24,
+     "e": 33.28
+    },
+    {
+     "w": "I'll",
+     "s": 33.28,
+     "e": 33.43
+    },
+    {
+     "w": "have...",
+     "s": 33.43,
+     "e": 33.96
+    },
+    {
+     "w": "A",
+     "s": 33.96,
+     "e": 34.1
+    },
+    {
+     "w": "salad?",
+     "s": 34.1,
+     "e": 34.38
+    }
+   ],
+   "cap": {
+    "start": 33.233,
+    "duration": 1.733
+   },
+   "peak": {
+    "t": 33.567,
+    "db": -11.9
+   }
+  },
+  {
+   "i": 19,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 35.78,
+   "end": 37.32,
+   "text": "You can just get him a lemon to suck on.",
+   "caption": "You can just get him a lemon to suck on.",
+   "words": [
+    {
+     "w": "You",
+     "s": 35.78,
+     "e": 35.78
+    },
+    {
+     "w": "can",
+     "s": 35.78,
+     "e": 35.78
+    },
+    {
+     "w": "just",
+     "s": 35.78,
+     "e": 35.78
+    },
+    {
+     "w": "get",
+     "s": 35.78,
+     "e": 35.78
+    },
+    {
+     "w": "him",
+     "s": 35.78,
+     "e": 35.79
+    },
+    {
+     "w": "a",
+     "s": 35.79,
+     "e": 35.92
+    },
+    {
+     "w": "lemon",
+     "s": 35.92,
+     "e": 36.29
+    },
+    {
+     "w": "to",
+     "s": 36.29,
+     "e": 36.46
+    },
+    {
+     "w": "suck",
+     "s": 36.46,
+     "e": 36.8
+    },
+    {
+     "w": "on.",
+     "s": 36.8,
+     "e": 37.32
+    }
+   ],
+   "cap": {
+    "start": 35.767,
+    "duration": 1.667
+   },
+   "peak": {
+    "t": 36.533,
+    "db": -17
+   }
+  },
+  {
+   "i": 20,
+   "speaker": "IJICHI",
+   "style": "normal",
+   "start": 37.44,
+   "end": 40.3,
+   "text": "My word. Good sir, I do believe I mistook you for an infant.",
+   "caption": "My word. Good sir, I do believe I mistook you for an infant.",
+   "words": [
+    {
+     "w": "My",
+     "s": 37.44,
+     "e": 37.58
+    },
+    {
+     "w": "word.",
+     "s": 37.58,
+     "e": 38.12
+    },
+    {
+     "w": "Good",
+     "s": 38.12,
+     "e": 38.31
+    },
+    {
+     "w": "sir,",
+     "s": 38.31,
+     "e": 38.54
+    },
+    {
+     "w": "I",
+     "s": 38.54,
+     "e": 38.57
+    },
+    {
+     "w": "do",
+     "s": 38.57,
+     "e": 38.69
+    },
+    {
+     "w": "believe",
+     "s": 38.69,
+     "e": 39.01
+    },
+    {
+     "w": "I",
+     "s": 39.01,
+     "e": 39.05
+    },
+    {
+     "w": "mistook",
+     "s": 39.05,
+     "e": 39.41
+    },
+    {
+     "w": "you",
+     "s": 39.41,
+     "e": 39.52
+    },
+    {
+     "w": "for",
+     "s": 39.52,
+     "e": 39.66
+    },
+    {
+     "w": "an",
+     "s": 39.66,
+     "e": 39.75
+    },
+    {
+     "w": "infant.",
+     "s": 39.75,
+     "e": 40.3
+    }
+   ],
+   "cap": {
+    "start": 37.433,
+    "duration": 3.067
+   },
+   "peak": {
+    "t": 37.767,
+    "db": -9.9
+   }
+  },
+  {
+   "i": 21,
+   "speaker": "MEGUMI",
+   "style": "shout",
+   "start": 40.5,
+   "end": 41.06,
+   "text": "How rude!",
+   "caption": "How rude!",
+   "words": [
+    {
+     "w": "How",
+     "s": 40.5,
+     "e": 40.64
+    },
+    {
+     "w": "rude!",
+     "s": 40.64,
+     "e": 41.06
+    }
+   ],
+   "cap": {
+    "start": 40.5,
+    "duration": 0.833
+   },
+   "peak": {
+    "t": 40.567,
+    "db": -8.7
+   }
+  },
+  {
+   "i": 22,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 41.34,
+   "end": 42.9,
+   "text": "Well, you can make it up to me by fetching the wine list.",
+   "caption": "Well, you can make it up to me by fetching the wine list.",
+   "words": [
+    {
+     "w": "Well,",
+     "s": 41.34,
+     "e": 41.35
+    },
+    {
+     "w": "you",
+     "s": 41.35,
+     "e": 41.48
+    },
+    {
+     "w": "can",
+     "s": 41.48,
+     "e": 41.5
+    },
+    {
+     "w": "make",
+     "s": 41.5,
+     "e": 41.67
+    },
+    {
+     "w": "it",
+     "s": 41.67,
+     "e": 41.72
+    },
+    {
+     "w": "up",
+     "s": 41.72,
+     "e": 41.8
+    },
+    {
+     "w": "to",
+     "s": 41.8,
+     "e": 41.86
+    },
+    {
+     "w": "me",
+     "s": 41.86,
+     "e": 41.93
+    },
+    {
+     "w": "by",
+     "s": 41.93,
+     "e": 42
+    },
+    {
+     "w": "fetching",
+     "s": 42,
+     "e": 42.29
+    },
+    {
+     "w": "the",
+     "s": 42.29,
+     "e": 42.41
+    },
+    {
+     "w": "wine",
+     "s": 42.41,
+     "e": 42.56
+    },
+    {
+     "w": "list.",
+     "s": 42.56,
+     "e": 42.9
+    }
+   ],
+   "cap": {
+    "start": 41.333,
+    "duration": 1.7
+   },
+   "peak": {
+    "t": 41.433,
+    "db": -12.6
+   }
+  },
+  {
+   "i": 23,
+   "speaker": "IJICHI",
+   "style": "normal",
+   "start": 43.02,
+   "end": 44,
+   "text": "Right away, sir.",
+   "caption": "Right away, sir.",
+   "words": [
+    {
+     "w": "Right",
+     "s": 43.02,
+     "e": 43.22
+    },
+    {
+     "w": "away,",
+     "s": 43.22,
+     "e": 43.59
+    },
+    {
+     "w": "sir.",
+     "s": 43.59,
+     "e": 44
+    }
+   ],
+   "cap": {
+    "start": 43.033,
+    "duration": 1.033
+   },
+   "peak": {
+    "t": 43.2,
+    "db": -13.2
+   }
+  },
+  {
+   "i": 24,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 44.08,
+   "end": 45.58,
+   "text": "Hey, he is actually an infant, so don't do that.",
+   "caption": "Hey, he is actually an infant, so don't do that.",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 44.08,
+     "e": 44.22
+    },
+    {
+     "w": "he",
+     "s": 44.22,
+     "e": 44.25
+    },
+    {
+     "w": "is",
+     "s": 44.25,
+     "e": 44.32
+    },
+    {
+     "w": "actually",
+     "s": 44.32,
+     "e": 44.61
+    },
+    {
+     "w": "an",
+     "s": 44.61,
+     "e": 44.68
+    },
+    {
+     "w": "infant,",
+     "s": 44.68,
+     "e": 44.97
+    },
+    {
+     "w": "so",
+     "s": 44.97,
+     "e": 45.04
+    },
+    {
+     "w": "don't",
+     "s": 45.04,
+     "e": 45.21
+    },
+    {
+     "w": "do",
+     "s": 45.21,
+     "e": 45.3
+    },
+    {
+     "w": "that.",
+     "s": 45.3,
+     "e": 45.58
+    }
+   ],
+   "cap": {
+    "start": 44.067,
+    "duration": 1.567
+   },
+   "peak": {
+    "t": 44.4,
+    "db": -12.3
+   }
+  },
+  {
+   "i": 25,
+   "speaker": "MEGUMI",
+   "style": "deadpan",
+   "start": 45.64,
+   "end": 46.52,
+   "text": "You would be a narc.",
+   "caption": "You would be a narc.",
+   "words": [
+    {
+     "w": "You",
+     "s": 45.64,
+     "e": 45.78
+    },
+    {
+     "w": "would",
+     "s": 45.78,
+     "e": 45.99
+    },
+    {
+     "w": "be",
+     "s": 45.99,
+     "e": 46.1
+    },
+    {
+     "w": "a",
+     "s": 46.1,
+     "e": 46.14
+    },
+    {
+     "w": "narc.",
+     "s": 46.14,
+     "e": 46.52
+    }
+   ],
+   "cap": {
+    "start": 45.633,
+    "duration": 1.333
+   },
+   "peak": {
+    "t": 45.933,
+    "db": -21.2
+   }
+  },
+  {
+   "i": 26,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 46.96,
+   "end": 50.52,
+   "text": "I'll tell you what. I'll let you date my mommy for 500 bucks a month.",
+   "caption": "I'll tell you what. I'll let you date my mommy for 500 bucks a month.",
+   "words": [
+    {
+     "w": "I'll",
+     "s": 46.96,
+     "e": 46.96
+    },
+    {
+     "w": "tell",
+     "s": 46.96,
+     "e": 47.07
+    },
+    {
+     "w": "you",
+     "s": 47.07,
+     "e": 47.1
+    },
+    {
+     "w": "what.",
+     "s": 47.1,
+     "e": 47.44
+    },
+    {
+     "w": "I'll",
+     "s": 47.44,
+     "e": 47.69
+    },
+    {
+     "w": "let",
+     "s": 47.69,
+     "e": 47.88
+    },
+    {
+     "w": "you",
+     "s": 47.88,
+     "e": 48.07
+    },
+    {
+     "w": "date",
+     "s": 48.07,
+     "e": 48.4
+    },
+    {
+     "w": "my",
+     "s": 48.4,
+     "e": 48.46
+    },
+    {
+     "w": "mommy",
+     "s": 48.46,
+     "e": 48.78
+    },
+    {
+     "w": "for",
+     "s": 48.78,
+     "e": 48.97
+    },
+    {
+     "w": "500",
+     "s": 48.97,
+     "e": 49.55
+    },
+    {
+     "w": "bucks",
+     "s": 49.55,
+     "e": 49.87
+    },
+    {
+     "w": "a",
+     "s": 49.87,
+     "e": 49.94
+    },
+    {
+     "w": "month.",
+     "s": 49.94,
+     "e": 50.52
+    }
+   ],
+   "cap": {
+    "start": 46.967,
+    "duration": 3.8
+   },
+   "peak": {
+    "t": 47.767,
+    "db": -10.6
+   }
+  },
+  {
+   "i": 27,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 50.76,
+   "end": 52.72,
+   "text": "500? That's more than my car payment. No deal.",
+   "caption": "500? That's more than my car payment. No deal.",
+   "words": [
+    {
+     "w": "500?",
+     "s": 50.76,
+     "e": 51.04
+    },
+    {
+     "w": "That's",
+     "s": 51.04,
+     "e": 51.29
+    },
+    {
+     "w": "more",
+     "s": 51.29,
+     "e": 51.46
+    },
+    {
+     "w": "than",
+     "s": 51.46,
+     "e": 51.63
+    },
+    {
+     "w": "my",
+     "s": 51.63,
+     "e": 51.71
+    },
+    {
+     "w": "car",
+     "s": 51.71,
+     "e": 51.84
+    },
+    {
+     "w": "payment.",
+     "s": 51.84,
+     "e": 52.27
+    },
+    {
+     "w": "No",
+     "s": 52.27,
+     "e": 52.35
+    },
+    {
+     "w": "deal.",
+     "s": 52.35,
+     "e": 52.72
+    }
+   ],
+   "cap": {
+    "start": 50.767,
+    "duration": 2.133
+   },
+   "peak": {
+    "t": 51.933,
+    "db": -10.8
+   }
+  },
+  {
+   "i": 28,
+   "speaker": "MEGUMI",
+   "style": "deadpan",
+   "start": 52.9,
+   "end": 54.58,
+   "text": "Oh, that makes me sad.",
+   "caption": "Oh, that makes me sad.",
+   "words": [
+    {
+     "w": "Oh,",
+     "s": 52.9,
+     "e": 53.04
+    },
+    {
+     "w": "that",
+     "s": 53.04,
+     "e": 53.36
+    },
+    {
+     "w": "makes",
+     "s": 53.36,
+     "e": 53.76
+    },
+    {
+     "w": "me",
+     "s": 53.76,
+     "e": 53.92
+    },
+    {
+     "w": "sad.",
+     "s": 53.92,
+     "e": 54.44
+    },
+    {
+     "w": "I",
+     "s": 54.44,
+     "e": 54.58
+    }
+   ],
+   "cap": {
+    "start": 52.9,
+    "duration": 1.533
+   },
+   "peak": {
+    "t": 54.233,
+    "db": -14.8
+   }
+  },
+  {
+   "i": 29,
+   "speaker": "MEGUMI",
+   "style": "normal",
+   "start": 54.44,
+   "end": 56.32,
+   "text": "I think I'm gonna... I think I'm gonna...",
+   "caption": "I think I'm gonna… I think I'm gonna…",
+   "words": [
+    {
+     "w": "I",
+     "s": 54.44,
+     "e": 54.58
+    },
+    {
+     "w": "think",
+     "s": 54.58,
+     "e": 54.72
+    },
+    {
+     "w": "I'm",
+     "s": 54.72,
+     "e": 54.9
+    },
+    {
+     "w": "gonna...",
+     "s": 54.9,
+     "e": 55.56
+    },
+    {
+     "w": "I",
+     "s": 55.56,
+     "e": 55.57
+    },
+    {
+     "w": "think",
+     "s": 55.57,
+     "e": 55.71
+    },
+    {
+     "w": "I'm",
+     "s": 55.71,
+     "e": 55.88
+    },
+    {
+     "w": "gonna...",
+     "s": 55.88,
+     "e": 56.18
+    },
+    {
+     "w": "Hey,",
+     "s": 56.18,
+     "e": 56.32
+    }
+   ],
+   "cap": {
+    "start": 54.433,
+    "duration": 1.733
+   },
+   "peak": {
+    "t": 55.967,
+    "db": -9.1
+   }
+  },
+  {
+   "i": 30,
+   "speaker": "GOJO",
+   "style": "normal",
+   "start": 56.18,
+   "end": 56.6,
+   "text": "Hey, what are you doing?",
+   "caption": "Hey, what are you doing?",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 56.18,
+     "e": 56.32
+    },
+    {
+     "w": "what",
+     "s": 56.32,
+     "e": 56.33
+    },
+    {
+     "w": "are",
+     "s": 56.33,
+     "e": 56.38
+    },
+    {
+     "w": "you",
+     "s": 56.38,
+     "e": 56.43
+    },
+    {
+     "w": "doing?",
+     "s": 56.43,
+     "e": 56.6
+    }
+   ],
+   "cap": {
+    "start": 56.167,
+    "duration": 1.033
+   },
+   "peak": {
+    "t": 56.167,
+    "db": -13.6
+   }
+  },
+  {
+   "i": 31,
+   "speaker": "GOJO",
+   "style": "shout",
+   "start": 57.3,
+   "end": 59.56,
+   "text": "Hey, stop! Okay, okay, okay! I'll pay the 500!",
+   "caption": "Hey, stop! Okay, okay, okay! I'll pay the 500!",
+   "words": [
+    {
+     "w": "Hey,",
+     "s": 57.3,
+     "e": 57.44
+    },
+    {
+     "w": "stop!",
+     "s": 57.44,
+     "e": 57.96
+    },
+    {
+     "w": "Okay,",
+     "s": 57.96,
+     "e": 58.27
+    },
+    {
+     "w": "okay,",
+     "s": 58.27,
+     "e": 58.58
+    },
+    {
+     "w": "okay!",
+     "s": 58.58,
+     "e": 59.01
+    },
+    {
+     "w": "I'll",
+     "s": 59.01,
+     "e": 59.09
+    },
+    {
+     "w": "pay",
+     "s": 59.09,
+     "e": 59.16
+    },
+    {
+     "w": "the",
+     "s": 59.16,
+     "e": 59.23
+    },
+    {
+     "w": "500!",
+     "s": 59.23,
+     "e": 59.56
+    }
+   ],
+   "cap": {
+    "start": 57.3,
+    "duration": 2.7
+   },
+   "peak": {
+    "t": 58.933,
+    "db": -9.3
+   }
+  },
+  {
+   "i": 32,
+   "speaker": "MEGUMI",
+   "style": "deadpan",
+   "start": 60,
+   "end": 63.1,
+   "text": "Happy birthday to me.",
+   "caption": "Happy birthday to me.",
+   "words": [
+    {
+     "w": "Happy",
+     "s": 60.14,
+     "e": 60.77
+    },
+    {
+     "w": "birthday",
+     "s": 60.77,
+     "e": 62
+    },
+    {
+     "w": "to",
+     "s": 62,
+     "e": 62.31
+    },
+    {
+     "w": "me.",
+     "s": 62.31,
+     "e": 63.1
+    }
+   ],
+   "cap": {
+    "start": 60,
+    "duration": 3.7
+   },
+   "peak": {
+    "t": 60.1,
+    "db": -10.4
+   }
+  },
+  {
+   "i": 33,
+   "speaker": "TAG",
+   "style": "normal",
+   "start": 64.4,
+   "end": 64.96,
+   "text": "Wapsicle!",
+   "caption": "(Glopsicle!)",
+   "words": [
+    {
+     "w": "Wapsicle!",
+     "s": 64.4,
+     "e": 64.96
+    }
+   ],
+   "cap": {
+    "start": 64.4,
+    "duration": 1.767
+   },
+   "peak": {
+    "t": 64.467,
+    "db": -10.5
+   }
+  }
+ ],
+ "pauses": [
+  {
+   "after": 2,
+   "start": 4.92,
+   "end": 5.94,
+   "len": 1.02
+  },
+  {
+   "after": 15,
+   "start": 26.5,
+   "end": 28.08,
+   "len": 1.58
+  },
+  {
+   "after": 18,
+   "start": 34.38,
+   "end": 35.78,
+   "len": 1.4
+  },
+  {
+   "after": 25,
+   "start": 46.52,
+   "end": 46.96,
+   "len": 0.44
+  },
+  {
+   "after": 30,
+   "start": 56.6,
+   "end": 57.3,
+   "len": 0.7
+  },
+  {
+   "after": 31,
+   "start": 59.56,
+   "end": 60,
+   "len": 0.44
+  },
+  {
+   "after": 32,
+   "start": 63.1,
+   "end": 64.4,
+   "len": 1.3
+  }
+ ],
+ "loudEvents": [
+  {
+   "start": 59.767,
+   "end": 59.933,
+   "peak": 59.767,
+   "peakDb": -12.2
+  },
+  {
+   "start": 65.1,
+   "end": 65.267,
+   "peak": 65.133,
+   "peakDb": -12.1
+  }
+ ]
+}
